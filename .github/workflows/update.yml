@@ -1,0 +1,45 @@
+# Re-downloads every Nobel Prize and laureate from the Nobel Prize API and rebuilds data/*.csv.
+# Prizes are announced in October and the API corrects records in between, so this runs monthly (15th, 06:07 UTC).
+# The fetch fails loudly on an HTTP error or an unexpected response; the build fails on an unexpected header
+# or row; the data gate (datasets/datapressr) blocks a shrunk or broken file. When the data changed it commits to
+# main and opens an issue for an agent to update the quoted figures.
+name: update
+on:
+  schedule:
+    - cron: "7 6 15 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch Nobel Prize API
+        run: python3 scripts/fetch.py
+      - name: Build CSVs
+        run: python3 scripts/build.py
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+      - name: Commit to main when the data changed; flag the quoted figures for an agent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/ archive/; then
+            echo "Data unchanged; nothing to do"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ archive/
+          git commit -m "Rebuild from new Nobel Prize data"
+          git push origin HEAD:main
+          if git diff --quiet HEAD~1 -- data/; then exit 0; fi
+          git diff --stat HEAD~1 -- data/ > /tmp/stat.txt
+          gh issue create --title "nobel-prizes refreshed on $(date -u +%F): update the quoted figures" --body "The Nobel Prize API changed; the data gate passed and it is on main. For an agent (no human review needed): after new prizes (October), update README.md (lede, What stands out, counts), the datapackage.json description and the view title and description (scripts/package.py, then python3 scripts/package.py); for small corrections check whether any quoted count moved, and fact-check each changed number against data/. Diff: $(cat /tmp/stat.txt)"

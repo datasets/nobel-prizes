@@ -1,0 +1,1029 @@
+laureate_id,name,full_name,type,gender,birth_date,birth_city,birth_country,birth_country_now,death_date,prizes,wikidata_id
+1,Wilhelm Conrad Röntgen,Wilhelm Conrad Röntgen,person,male,1845-03-27,Lennep,Prussia,Germany,1923-02-10,1,Q35149
+2,Hendrik A. Lorentz,Hendrik Antoon Lorentz,person,male,1853-07-18,Arnhem,the Netherlands,the Netherlands,1928-02-04,1,Q41688
+3,Pieter Zeeman,Pieter Zeeman,person,male,1865-05-25,Zonnemaire,the Netherlands,the Netherlands,1943-10-09,1,Q79000
+4,Henri Becquerel,Antoine Henri Becquerel,person,male,1852-12-15,Paris,France,France,1908-08-25,1,Q41269
+5,Pierre Curie,Pierre Curie,person,male,1859-05-15,Paris,France,France,1906-04-19,1,Q37463
+6,Marie Curie,"Marie Curie, née Skłodowska",person,female,1867-11-07,Warsaw,Russian Empire,Poland,1934-07-04,2,Q7186
+8,Lord Rayleigh,Lord Rayleigh (John William Strutt),person,male,1842-11-12,"Langford Grove, Maldon, Essex",United Kingdom,United Kingdom,1919-06-30,1,Q83297
+9,Philipp Lenard,Philipp Eduard Anton von Lenard,person,male,1862-06-07,Pressburg,Hungary,Slovakia,1947-05-20,1,Q57063
+10,J.J. Thomson,Joseph John Thomson,person,male,1856-12-18,Cheetham Hill,United Kingdom,United Kingdom,1940-08-30,1,Q47285
+11,Albert A. Michelson,Albert Abraham Michelson,person,male,1852-12-19,Strelno,Prussia,Poland,1931-05-09,1,Q127234
+12,Gabriel Lippmann,Gabriel Lippmann,person,male,1845-08-16,Hollerich,Luxembourg,Luxembourg,1921-07-13,1,Q133232
+13,Guglielmo Marconi,Guglielmo Marconi,person,male,1874-04-25,Bologna,Italy,Italy,1937-07-20,1,Q36488
+14,Ferdinand Braun,Karl Ferdinand Braun,person,male,1850-06-06,Fulda,Hesse-Kassel,Germany,1918-04-20,1,Q57077
+15,Johannes Diderik van der Waals,Johannes Diderik van der Waals,person,male,1837-11-23,Leiden,the Netherlands,the Netherlands,1923-03-08,1,Q131721
+16,Wilhelm Wien,Wilhelm Wien,person,male,1864-01-13,Gaffken,Prussia,Russia,1928-08-30,1,Q57068
+17,Gustaf Dalén,Nils Gustaf Dalén,person,male,1869-11-30,Stenstorp,Sweden,Sweden,1937-12-09,1,Q160518
+18,Heike Kamerlingh Onnes,Heike Kamerlingh Onnes,person,male,1853-09-21,Groningen,the Netherlands,the Netherlands,1926-02-21,1,Q62891
+19,Max von Laue,Max von Laue,person,male,1879-10-09,Pfaffendorf,Germany,Germany,1960-04-23,1,Q57067
+20,William Bragg,Sir William Henry Bragg,person,male,1862-07-02,Wigton,United Kingdom,United Kingdom,1942-03-12,1,Q133747
+21,Lawrence Bragg,William Lawrence Bragg,person,male,1890-03-31,Adelaide,Australia,Australia,1971-07-01,1,Q131729
+22,Charles Glover Barkla,Charles Glover Barkla,person,male,1877-06-07,Widnes,United Kingdom,United Kingdom,1944-10-23,1,Q160522
+23,Max Planck,Max Karl Ernst Ludwig Planck,person,male,1858-04-23,Kiel,Schleswig,Germany,1947-10-04,1,Q9021
+24,Johannes Stark,Johannes Stark,person,male,1874-04-15,Schickenhof,Germany,Germany,1957-06-21,1,Q57092
+25,Charles Edouard Guillaume,Charles Edouard Guillaume,person,male,1861-02-15,Fleurier,Switzerland,Switzerland,1938-06-13,1,Q123026
+26,Albert Einstein,Albert Einstein,person,male,1879-03-14,Ulm,Germany,Germany,1955-04-18,1,Q937
+27,Niels Bohr,Niels Henrik David Bohr,person,male,1885-10-07,Copenhagen,Denmark,Denmark,1962-11-18,1,Q7085
+28,Robert A. Millikan,Robert Andrews Millikan,person,male,1868-03-22,"Morrison, IL",USA,USA,1953-12-19,1,Q130975
+29,Manne Siegbahn,Karl Manne Georg Siegbahn,person,male,1886-12-03,Örebro,Sweden,Sweden,1978-09-26,1,Q170741
+30,James Franck,James Franck,person,male,1882-08-26,Hamburg,Germany,Germany,1964-05-21,1,Q57066
+31,Gustav Hertz,Gustav Ludwig Hertz,person,male,1887-07-22,Hamburg,Germany,Germany,1975-10-30,1,Q57070
+32,Jean Baptiste Perrin,Jean Baptiste Perrin,person,male,1870-09-30,Lille,France,France,1942-04-17,1,Q134085
+33,Arthur H. Compton,Arthur Holly Compton,person,male,1892-09-10,"Wooster, OH",USA,USA,1962-03-15,1,Q127944
+34,C.T.R. Wilson,Charles Thomson Rees Wilson,person,male,1869-02-14,Glencorse,Scotland,Scotland,1959-11-15,1,Q162900
+35,Owen Willans Richardson,Owen Willans Richardson,person,male,1879-04-26,Dewsbury,United Kingdom,United Kingdom,1959-02-15,1,Q169330
+36,Louis de Broglie,Prince Louis-Victor Pierre Raymond de Broglie,person,male,1892-08-15,Dieppe,France,France,1987-03-19,1,Q83331
+37,Sir Chandrasekhara Venkata Raman,Sir Chandrasekhara Venkata Raman,person,male,1888-11-07,Tiruchirappalli,India,India,1970-11-21,1,Q60429
+38,Werner Heisenberg,Werner Karl Heisenberg,person,male,1901-12-05,Würzburg,Germany,Germany,1976-02-01,1,Q40904
+39,Erwin Schrödinger,Erwin Schrödinger,person,male,1887-08-12,Vienna,Austria,Austria,1961-01-04,1,Q9130
+40,Paul A.M. Dirac,Paul Adrien Maurice Dirac,person,male,1902-08-08,Bristol,United Kingdom,United Kingdom,1984-10-20,1,Q47480
+41,James Chadwick,James Chadwick,person,male,1891-10-20,Manchester,United Kingdom,United Kingdom,1974-07-24,1,Q80884
+42,Victor F. Hess,Victor Franz Hess,person,male,1883-06-24,Peggau,Austria,Austria,1964-12-17,1,Q78520
+43,Carl D. Anderson,Carl David Anderson,person,male,1905-09-03,"New York, NY",USA,USA,1991-01-11,1,Q169366
+44,Clinton Davisson,Clinton Joseph Davisson,person,male,1881-10-22,"Bloomington, IL",USA,USA,1958-02-01,1,Q133222
+45,George Paget Thomson,George Paget Thomson,person,male,1892-05-03,Cambridge,United Kingdom,United Kingdom,1975-09-10,1,Q133846
+46,Enrico Fermi,Enrico Fermi,person,male,1901-09-29,Rome,Italy,Italy,1954-11-28,1,Q8753
+47,Ernest Lawrence,Ernest Orlando Lawrence,person,male,1901-08-08,"Canton, SD",USA,USA,1958-08-27,1,Q169577
+48,Otto Stern,Otto Stern,person,male,1888-02-17,Sorau,Germany,Poland,1969-08-17,1,Q57072
+49,Isidor Isaac Rabi,Isidor Isaac Rabi,person,male,1898-07-29,Rymanow,Austria-Hungary,Poland,1988-01-11,1,Q165969
+50,Wolfgang Pauli,Wolfgang Pauli,person,male,1900-04-25,Vienna,Austria,Austria,1958-12-15,1,Q65989
+51,Percy W. Bridgman,Percy Williams Bridgman,person,male,1882-04-21,"Cambridge, MA",USA,USA,1961-08-20,1,Q172118
+52,Edward V. Appleton,Sir Edward Victor Appleton,person,male,1892-09-06,Bradford,United Kingdom,United Kingdom,1965-04-21,1,Q153194
+53,Patrick M.S. Blackett,Patrick Maynard Stuart Blackett,person,male,1897-11-18,London,United Kingdom,United Kingdom,1974-07-13,1,Q184499
+54,Hideki Yukawa,Hideki Yukawa,person,male,1907-01-23,Tokyo,Japan,Japan,1981-09-08,1,Q155777
+55,Cecil Powell,Cecil Frank Powell,person,male,1903-12-05,Tonbridge,United Kingdom,United Kingdom,1969-08-09,1,Q178103
+56,John Cockcroft,Sir John Douglas Cockcroft,person,male,1897-05-27,Todmorden,United Kingdom,United Kingdom,1967-09-18,1,Q62897
+57,Ernest T.S. Walton,Ernest Thomas Sinton Walton,person,male,1903-10-06,Dungarvan,Ireland,Ireland,1995-06-25,1,Q183631
+58,Felix Bloch,Felix Bloch,person,male,1905-10-23,Zurich,Switzerland,Switzerland,1983-09-10,1,Q123022
+59,E. M. Purcell,Edward Mills Purcell,person,male,1912-08-30,"Taylorville, IL",USA,USA,1997-03-07,1,Q183270
+60,Frits Zernike,Frits Zernike,person,male,1888-07-16,Amsterdam,the Netherlands,the Netherlands,1966-03-10,1,Q188293
+61,Max Born,Max Born,person,male,1882-12-11,Breslau,Germany,Poland,1970-01-05,1,Q58978
+62,Walther Bothe,Walther Bothe,person,male,1891-01-08,Oranienburg,Germany,Germany,1957-02-08,1,Q76474
+63,Willis E. Lamb,Willis Eugene Lamb,person,male,1913-07-12,"Los Angeles, CA",USA,USA,2008-05-15,1,Q186497
+64,Polykarp Kusch,Polykarp Kusch,person,male,1911-01-26,Blankenburg,Germany,Germany,1993-03-20,1,Q184571
+65,William B. Shockley,William Bradford Shockley,person,male,1910-02-13,London,United Kingdom,United Kingdom,1989-08-12,1,Q163415
+66,John Bardeen,John Bardeen,person,male,1908-05-23,"Madison, WI",USA,USA,1991-01-30,2,Q949
+67,Walter H. Brattain,Walter Houser Brattain,person,male,1902-02-10,Amoy,China,China,1987-10-13,1,Q184577
+68,Chen Ning Yang,Chen Ning Yang,person,male,1922-09-22,"Hofei, Anhwei",China,China,2025-10-18,1,Q181369
+69,Tsung-Dao Lee,Tsung-Dao (T.D.) Lee,person,male,1926-11-24,Shanghai,China,China,2024-08-04,1,Q183679
+70,Pavel A. Cherenkov,Pavel Alekseyevich Cherenkov,person,male,1904-07-28,Novaya Chigla,Russia,Russia,1990-01-06,1,Q76970
+71,Igor Y. Tamm,Igor Yevgenyevich Tamm,person,male,1895-07-08,Vladivostok,Russia,Russia,1971-04-12,1,Q155759
+72,Emilio Segrè,Emilio Gino Segrè,person,male,1905-02-01,Tivoli,Italy,Italy,1989-04-22,1,Q173028
+73,Owen Chamberlain,Owen Chamberlain,person,male,1920-07-10,"San Francisco, CA",USA,USA,2006-02-28,1,Q183655
+74,Donald A. Glaser,Donald Arthur Glaser,person,male,1926-09-21,"Cleveland, OH",USA,USA,2013-02-28,1,Q80905
+75,Robert Hofstadter,Robert Hofstadter,person,male,1915-02-05,"New York, NY",USA,USA,1990-11-17,1,Q130113
+76,Rudolf Mössbauer,Rudolf Ludwig Mössbauer,person,male,1929-01-31,Munich,Germany,Germany,2011-09-14,1,Q44286
+77,Lev Landau,Lev Davidovich Landau,person,male,1908-01-22,Baku,Russian Empire,Azerbaijan,1968-04-01,1,Q133267
+78,Eugene Wigner,Eugene Paul Wigner,person,male,1902-11-17,Budapest,Austria-Hungary,Hungary,1995-01-01,1,Q155790
+79,Maria Goeppert Mayer,Maria Goeppert Mayer,person,female,1906-06-28,Kattowitz,Germany,Poland,1972-02-20,1,Q57100
+80,J. Hans D. Jensen,J. Hans D. Jensen,person,male,1907-06-25,Hamburg,Germany,Germany,1973-02-11,1,Q76797
+81,Charles H. Townes,Charles Hard Townes,person,male,1915-07-28,"Greenville, SC",USA,USA,2015-01-27,1,Q184566
+82,Nicolay G. Basov,Nicolay Gennadiyevich Basov,person,male,1922-12-14,Usman,USSR,Russia,2001-07-01,1,Q83557
+83,Aleksandr M. Prokhorov,Aleksandr Mikhailovich Prokhorov,person,male,1916-07-11,Atherton,Australia,Australia,2002-01-08,1,Q83552
+84,Sin-Itiro Tomonaga,Sin-Itiro Tomonaga,person,male,1906-03-31,Kyoto,Japan,Japan,1979-07-08,1,Q184563
+85,Julian Schwinger,Julian Schwinger,person,male,1918-02-12,"New York, NY",USA,USA,1994-07-16,1,Q186465
+86,Richard P. Feynman,Richard P. Feynman,person,male,1918-05-11,"New York, NY",USA,USA,1988-02-15,1,Q39246
+87,Alfred Kastler,Alfred Kastler,person,male,1902-05-03,Guebwiller,Germany,France,1984-01-07,1,Q71023
+88,Hans Bethe,Hans Albrecht Bethe,person,male,1906-07-02,Strasbourg,Germany,France,2005-03-06,1,Q155794
+89,Luis Alvarez,Luis Walter Alvarez,person,male,1911-06-13,"San Francisco, CA",USA,USA,1988-09-01,1,Q178344
+90,Murray Gell-Mann,Murray Gell-Mann,person,male,1929-09-15,"New York, NY",USA,USA,2019-05-24,1,Q172840
+91,Hannes Alfvén,Hannes Olof Gösta Alfvén,person,male,1908-05-30,Norrköping,Sweden,Sweden,1995-04-02,1,Q54945
+92,Louis Néel,Louis Eugène Félix Néel,person,male,1904-11-22,Lyon,France,France,2000-11-17,1,Q155781
+93,Dennis Gabor,Dennis Gabor,person,male,1900-06-05,Budapest,Hungary,Hungary,1979-02-08,1,Q155786
+95,Leon N. Cooper,Leon Neil Cooper,person,male,1930-02-28,"New York, NY",USA,USA,2024-10-23,1,Q82563
+96,Robert Schrieffer,John Robert Schrieffer,person,male,1931-05-31,"Oak Park, IL",USA,USA,2019-07-27,1,Q153201
+97,Leo Esaki,Leo Esaki,person,male,1925-03-12,Osaka,Japan,Japan,,1,Q179852
+98,Ivar Giaever,Ivar Giaever,person,male,1929-04-05,Bergen,Norway,Norway,2025-06-20,1,Q192688
+99,Brian D. Josephson,Brian David Josephson,person,male,1940-01-04,Cardiff,United Kingdom,United Kingdom,,1,Q181363
+100,Martin Ryle,Sir Martin Ryle,person,male,1918-09-27,Brighton,United Kingdom,United Kingdom,1984-10-14,1,Q190766
+101,Antony Hewish,Antony Hewish,person,male,1924-05-11,Fowey,United Kingdom,United Kingdom,2021-09-13,1,Q189990
+102,Aage N. Bohr,Aage Niels Bohr,person,male,1922-06-19,Copenhagen,Denmark,Denmark,2009-09-08,1,Q103854
+103,Ben R. Mottelson,Ben Roy Mottelson,person,male,1926-07-09,"Chicago, IL",USA,USA,2022-05-13,1,Q107423
+104,James Rainwater,Leo James Rainwater,person,male,1917-12-09,"Council, ID",USA,USA,1986-05-31,1,Q190745
+105,Burton Richter,Burton Richter,person,male,1931-03-22,"Brooklyn, NY",USA,USA,2018-07-18,1,Q192106
+106,Samuel C.C. Ting,Samuel Chao Chung Ting,person,male,1936-01-27,"Ann Arbor, MI",USA,USA,,1,Q192715
+107,Philip W. Anderson,Philip Warren Anderson,person,male,1923-12-13,"Indianapolis, IN",USA,USA,2020-03-29,1,Q190770
+108,Sir Nevill F. Mott,Sir Nevill Francis Mott,person,male,1905-09-30,Leeds,United Kingdom,United Kingdom,1996-08-08,1,Q189485
+109,John H. Van Vleck,John Hasbrouck Van Vleck,person,male,1899-03-13,"Middletown, CT",USA,USA,1980-10-27,1,Q193655
+110,Pyotr Kapitsa,Pyotr Leonidovich Kapitsa,person,male,1894-07-09,Kronshtadt,Russian Empire,Russia,1984-04-08,1,Q172844
+111,Arno Penzias,Arno Allan Penzias,person,male,1933-04-26,Munich,Germany,Germany,2024-01-22,1,Q172877
+112,Robert Woodrow Wilson,Robert Woodrow Wilson,person,male,1936-01-10,"Houston, TX",USA,USA,,1,Q171034
+113,Sheldon Glashow,Sheldon Lee Glashow,person,male,1932-12-05,"New York, NY",USA,USA,,1,Q107420
+114,Abdus Salam,Abdus Salam,person,male,1926-01-29,Jhang Maghiāna,India,Pakistan,1996-11-21,1,Q28189
+115,Steven Weinberg,Steven Weinberg,person,male,1933-05-03,"New York, NY",USA,USA,2021-07-23,1,Q179282
+116,James Cronin,James Watson Cronin,person,male,1931-09-29,"Chicago, IL",USA,USA,2016-08-25,1,Q193496
+117,Val Fitch,Val Logsdon Fitch,person,male,1923-03-10,"Merriman, NE",USA,USA,2015-02-05,1,Q206499
+118,Nicolaas Bloembergen,Nicolaas Bloembergen,person,male,1920-03-11,Dordrecht,the Netherlands,the Netherlands,2017-09-05,1,Q189987
+119,Arthur L. Schawlow,Arthur Leonard Schawlow,person,male,1921-05-05,"Mount Vernon, NY",USA,USA,1999-04-28,1,Q190503
+120,Kai M. Siegbahn,Kai M. Siegbahn,person,male,1918-04-20,Lund,Sweden,Sweden,2007-07-20,1,Q192712
+121,Kenneth G. Wilson,Kenneth G. Wilson,person,male,1936-06-08,"Waltham, MA",USA,USA,2013-06-15,1,Q193503
+122,Subrahmanyan Chandrasekhar,Subrahmanyan Chandrasekhar,person,male,1910-10-19,Lahore,India,Pakistan,1995-08-21,1,Q148109
+123,William A. Fowler,William Alfred Fowler,person,male,1911-08-09,"Pittsburgh, PA",USA,USA,1995-03-14,1,Q46120
+124,Carlo Rubbia,Carlo Rubbia,person,male,1934-03-31,Gorizia,Italy,Italy,,1,Q187199
+125,Simon van der Meer,Simon van der Meer,person,male,1925-11-24,the Hague,the Netherlands,the Netherlands,2011-03-04,1,Q104779
+126,Klaus von Klitzing,Klaus von Klitzing,person,male,1943-06-28,Schroda,German-occupied Poland,Poland,,1,Q71024
+127,Ernst Ruska,Ernst Ruska,person,male,1906-12-25,Heidelberg,Germany,Germany,1988-05-27,1,Q71022
+128,Gerd Binnig,Gerd Binnig,person,male,1947-07-20,Frankfurt-on-the-Main,West Germany,Germany,,1,Q76766
+129,Heinrich Rohrer,Heinrich Rohrer,person,male,1933-06-06,Buchs,Switzerland,Switzerland,2013-05-16,1,Q123029
+130,J. Georg Bednorz,J. Georg Bednorz,person,male,1950-05-16,Neuenkirchen,West Germany,Germany,,1,Q76687
+131,K. Alex Müller,K. Alexander Müller,person,male,1927-04-20,Basel,Switzerland,Switzerland,2023-01-09,1,Q122298
+132,Leon M. Lederman,Leon M. Lederman,person,male,1922-07-15,"New York, NY",USA,USA,2018-10-03,1,Q192695
+133,Melvin Schwartz,Melvin Schwartz,person,male,1932-11-02,"New York, NY",USA,USA,2006-08-28,1,Q189741
+134,Jack Steinberger,Jack Steinberger,person,male,1921-05-25,Bad Kissingen,Germany,Germany,2020-12-12,1,Q153210
+135,Norman F. Ramsey,Norman F. Ramsey,person,male,1915-08-27,"Washington, D.C.",USA,USA,2011-11-04,1,Q107419
+136,Hans G. Dehmelt,Hans G. Dehmelt,person,male,1922-09-09,Görlitz,Prussia,Germany,2017-03-07,1,Q70532
+137,Wolfgang Paul,Wolfgang Paul,person,male,1913-08-10,Lorenzkirch,Germany,Germany,1993-12-07,1,Q57227
+138,Jerome I. Friedman,Jerome I. Friedman,person,male,1930-03-28,"Chicago, IL",USA,USA,,1,Q187822
+139,Henry W. Kendall,Henry W. Kendall,person,male,1926-12-09,"Boston, MA",USA,USA,1999-02-15,1,Q190495
+140,Richard E. Taylor,Richard E. Taylor,person,male,1929-11-02,"Medicine Hat, Alberta",Canada,Canada,2018-02-22,1,Q201470
+141,Pierre-Gilles de Gennes,Pierre-Gilles de Gennes,person,male,1932-10-24,Paris,France,France,2007-05-18,1,Q187224
+142,Georges Charpak,Georges Charpak,person,male,1924-08-01,Dabrovica,Poland,Poland,2010-09-29,1,Q153178
+143,Russell A. Hulse,Russell A. Hulse,person,male,1950-11-28,"New York, NY",USA,USA,,1,Q156286
+144,Joseph H. Taylor Jr.,Joseph H. Taylor Jr.,person,male,1941-03-29,"Philadelphia, PA",USA,USA,,1,Q192685
+145,Bertram N. Brockhouse,Bertram N. Brockhouse,person,male,1918-07-15,"Lethbridge, Alberta",Canada,Canada,2003-10-13,1,Q192689
+146,Clifford G. Shull,Clifford G. Shull,person,male,1915-09-23,"Pittsburgh, PA",USA,USA,2001-03-31,1,Q201506
+147,Martin L. Perl,Martin L. Perl,person,male,1927-06-24,"New York, NY",USA,USA,2014-09-30,1,Q107416
+148,Frederick Reines,Frederick Reines,person,male,1918-03-16,"Paterson, NJ",USA,USA,1998-08-26,1,Q191922
+149,David M. Lee,David M. Lee,person,male,1931-01-20,"Rye, NY",USA,USA,,1,Q201853
+150,Douglas D. Osheroff,Douglas D. Osheroff,person,male,1945-08-01,"Aberdeen, WA",USA,USA,,1,Q206405
+151,Robert C. Richardson,Robert C. Richardson,person,male,1937-06-26,"Washington, D.C.",USA,USA,2013-02-19,1,Q192708
+152,Steven Chu,Steven Chu,person,male,1948-02-28,"St. Louis, MO",USA,USA,,1,Q172466
+153,Claude Cohen-Tannoudji,Claude Cohen-Tannoudji,person,male,1933-04-01,Constantine,French Algeria,Algeria,2026-10-22,1,Q190697
+154,William D. Phillips,William D. Phillips,person,male,1948-11-05,"Wilkes-Barre, PA",USA,USA,,1,Q190756
+155,Robert B. Laughlin,Robert B. Laughlin,person,male,1950-11-01,"Visalia, CA",USA,USA,,1,Q189997
+156,Horst L. Störmer,Horst L. Störmer,person,male,1949-04-06,Frankfurt-on-the-Main,West Germany,Germany,,1,Q71015
+157,Daniel C. Tsui,Daniel C. Tsui,person,male,1939-02-28,Henan,China,China,,1,Q202138
+158,Gerardus 't Hooft,Gerardus 't Hooft,person,male,1946-07-05,Den Helder,the Netherlands,the Netherlands,,1,Q184592
+159,Martinus J.G. Veltman,Martinus J.G. Veltman,person,male,1931-06-27,Waalwijk,the Netherlands,the Netherlands,2021-01-04,1,Q202149
+160,Jacobus H. van 't Hoff,Jacobus Henricus van 't Hoff,person,male,1852-08-30,Rotterdam,the Netherlands,the Netherlands,1911-03-01,1,Q102822
+161,Emil Fischer,Hermann Emil Fischer,person,male,1852-10-09,Euskirchen,Prussia,Germany,1919-07-15,1,Q70554
+162,Svante Arrhenius,Svante August Arrhenius,person,male,1859-02-19,Vik,Sweden,Sweden,1927-10-02,1,Q80956
+163,Sir William Ramsay,Sir William Ramsay,person,male,1852-10-02,Glasgow,Scotland,Scotland,1916-07-23,1,Q950726
+164,Adolf von Baeyer,Johann Friedrich Wilhelm Adolf von Baeyer,person,male,1835-10-31,Berlin,Prussia,Germany,1917-08-20,1,Q57078
+165,Henri Moissan,Henri Moissan,person,male,1852-09-28,Paris,France,France,1907-02-20,1,Q102804
+166,Eduard Buchner,Eduard Buchner,person,male,1860-05-20,Munich,Bavaria,Germany,1917-08-13,1,Q43917
+167,Ernest Rutherford,Ernest Rutherford,person,male,1871-08-30,Nelson,New Zealand,New Zealand,1937-10-19,1,Q9123
+168,Wilhelm Ostwald,Wilhelm Ostwald,person,male,1853-09-02,Riga,Russian Empire,Latvia,1932-04-04,1,Q12658
+169,Otto Wallach,Otto Wallach,person,male,1847-03-27,Koenigsberg,Germany,Russia,1931-02-26,1,Q57127
+172,Victor Grignard,Victor Grignard,person,male,1871-05-06,Cherbourg,France,France,1935-12-13,1,Q104582
+173,Paul Sabatier,Paul Sabatier,person,male,1854-11-05,Carcassonne,France,France,1941-08-14,1,Q104575
+174,Alfred Werner,Alfred Werner,person,male,1866-12-12,Mulhouse,France,France,1919-11-15,1,Q123014
+175,Theodore W. Richards,Theodore William Richards,person,male,1868-01-31,"Germantown, PA",USA,USA,1928-04-02,1,Q189465
+176,Richard Willstätter,Richard Martin Willstätter,person,male,1872-08-13,Karlsruhe,Germany,Germany,1942-08-03,1,Q77072
+177,Fritz Haber,Fritz Haber,person,male,1868-12-09,Breslau,Prussia,Poland,1934-01-29,1,Q57075
+178,Walther Nernst,Walther Hermann Nernst,person,male,1864-06-25,Briesen,Prussia,Poland,1941-11-18,1,Q57125
+179,Frederick Soddy,Frederick Soddy,person,male,1877-09-02,Eastbourne,United Kingdom,United Kingdom,1956-09-22,1,Q102830
+180,Francis W. Aston,Francis William Aston,person,male,1877-09-01,Harborne,United Kingdom,United Kingdom,1945-11-20,1,Q102291
+181,Fritz Pregl,Fritz Pregl,person,male,1869-09-03,Laibach,Austria-Hungary,Slovenia,1930-12-13,1,Q78482
+182,Richard Zsigmondy,Richard Adolf Zsigmondy,person,male,1865-04-01,Vienna,Austrian Empire,Austria,1929-09-24,1,Q78481
+183,The Svedberg,The (Theodor) Svedberg,person,male,1884-08-30,Fleräng,Sweden,Sweden,1971-02-25,1,Q186391
+184,Heinrich Wieland,Heinrich Otto Wieland,person,male,1877-06-04,Pforzheim,Germany,Germany,1957-08-05,1,Q76610
+185,Adolf Windaus,Adolf Otto Reinhold Windaus,person,male,1876-12-25,Berlin,Germany,Germany,1959-06-09,1,Q77142
+186,Arthur Harden,Arthur Harden,person,male,1865-10-12,Manchester,United Kingdom,United Kingdom,1940-06-17,1,Q189803
+187,Hans von Euler-Chelpin,Hans Karl August Simon von Euler-Chelpin,person,male,1873-02-15,Augsburg,Germany,Germany,1964-11-06,1,Q76613
+188,Hans Fischer,Hans Fischer,person,male,1881-07-27,Hoechst,Germany,Germany,1945-03-31,1,Q76604
+189,Carl Bosch,Carl Bosch,person,male,1874-08-27,Cologne,Germany,Germany,1940-04-26,1,Q76606
+190,Friedrich Bergius,Friedrich Bergius,person,male,1884-10-11,"Goldschmieden, near Breslau",Germany,Poland,1949-03-30,1,Q76614
+191,Irving Langmuir,Irving Langmuir,person,male,1881-01-31,"Brooklyn, NY",USA,USA,1957-08-16,1,Q184286
+192,Harold C. Urey,Harold Clayton Urey,person,male,1893-04-29,"Walkerton, IN",USA,USA,1981-01-05,1,Q179777
+193,Frédéric Joliot,Frédéric Joliot,person,male,1900-03-19,Paris,France,France,1958-08-14,1,Q150989
+194,Irène Joliot-Curie,Irène Joliot-Curie,person,female,1897-09-12,Paris,France,France,1956-03-17,1,Q7504
+195,Peter Debye,Petrus (Peter) Josephus Wilhelmus Debye,person,male,1884-03-24,Maastricht,the Netherlands,the Netherlands,1966-11-02,1,Q103835
+196,Norman Haworth,Walter Norman Haworth,person,male,1883-03-19,Chorley,United Kingdom,United Kingdom,1950-03-19,1,Q204600
+197,Paul Karrer,Paul Karrer,person,male,1889-04-21,Moscow,Russia,Russia,1971-06-18,1,Q73093
+198,Richard Kuhn,Richard Kuhn,person,male,1900-12-03,Vienna,Austria-Hungary,Austria,1967-07-31,1,Q78483
+199,Adolf Butenandt,Adolf Friedrich Johann Butenandt,person,male,1903-03-24,Bremerhaven-Lehe,Germany,Germany,1995-01-18,1,Q5327
+200,Leopold Ruzicka,Leopold Ruzicka,person,male,1887-09-13,Vukovar,Austria-Hungary,Croatia,1976-09-26,1,Q122996
+201,George de Hevesy,George de Hevesy,person,male,1885-08-01,Budapest,Austria-Hungary,Hungary,1966-07-05,1,Q76951
+202,Otto Hahn,Otto Hahn,person,male,1879-03-08,Frankfurt-on-the-Main,Germany,Germany,1968-07-28,1,Q57065
+203,Artturi Virtanen,Artturi Ilmari Virtanen,person,male,1895-01-15,Helsinki,Russian Empire,Finland,1973-11-11,1,Q157239
+204,James B. Sumner,James Batcheller Sumner,person,male,1887-11-19,"Canton, MA",USA,USA,1955-08-12,1,Q106756
+205,John H. Northrop,John Howard Northrop,person,male,1891-07-05,"Yonkers, NY",USA,USA,1987-05-27,1,Q106399
+206,Wendell M. Stanley,Wendell Meredith Stanley,person,male,1904-08-16,"Ridgeville, IN",USA,USA,1971-06-15,1,Q105937
+207,Sir Robert Robinson,Sir Robert Robinson,person,male,1886-09-13,"Rufford, near Chesterfield",United Kingdom,United Kingdom,1975-02-08,1,Q49351
+208,Arne Tiselius,Arne Wilhelm Kaurin Tiselius,person,male,1902-08-10,Stockholm,Sweden,Sweden,1971-10-29,1,Q233026
+209,William F. Giauque,William Francis Giauque,person,male,1895-05-12,Niagara Falls,Canada,Canada,1982-03-28,1,Q110073
+210,Otto Diels,Otto Paul Hermann Diels,person,male,1876-01-23,Hamburg,Germany,Germany,1954-03-07,1,Q76616
+211,Kurt Alder,Kurt Alder,person,male,1902-07-10,Königshütte,Prussia,Poland,1958-06-20,1,Q76595
+212,Edwin M. McMillan,Edwin Mattison McMillan,person,male,1907-09-18,"Redondo Beach, CA",USA,USA,1991-09-07,1,Q19009
+213,Glenn T. Seaborg,Glenn Theodore Seaborg,person,male,1912-04-19,"Ishpeming, MI",USA,USA,1999-02-25,1,Q48973
+214,Archer J.P. Martin,Archer John Porter Martin,person,male,1910-03-01,London,United Kingdom,United Kingdom,2002-07-28,1,Q48977
+215,Richard L.M. Synge,Richard Laurence Millington Synge,person,male,1914-10-28,Liverpool,United Kingdom,United Kingdom,1994-08-18,1,Q48979
+216,Hermann Staudinger,Hermann Staudinger,person,male,1881-03-23,Worms,Germany,Germany,1965-09-08,1,Q48956
+217,Linus Pauling,Linus Carl Pauling,person,male,1901-02-28,"Portland, OR",USA,USA,1994-08-19,2,Q48983
+218,Vincent du Vigneaud,Vincent du Vigneaud,person,male,1901-05-18,"Chicago, IL",USA,USA,1978-12-11,1,Q33128
+219,Sir Cyril Hinshelwood,Sir Cyril Norman Hinshelwood,person,male,1897-05-19,London,United Kingdom,United Kingdom,1967-10-09,1,Q48986
+220,Nikolay Semenov,Nikolay Nikolaevich Semenov,person,male,1896-04-03,Saratov,Russia,Russia,1986-09-25,1,Q48990
+221,Lord Todd,Lord (Alexander R.) Todd,person,male,1907-10-02,Glasgow,Scotland,Scotland,1997-01-10,1,Q157242
+222,Frederick Sanger,Frederick Sanger,person,male,1918-08-13,Rendcombe,United Kingdom,United Kingdom,2013-11-19,2,Q151564
+223,Jaroslav Heyrovsky,Jaroslav Heyrovsky,person,male,1890-12-20,Prague,Austria-Hungary,Czech Republic,1967-03-27,1,Q157701
+224,Willard F. Libby,Willard Frank Libby,person,male,1908-12-17,"Grand Valley, CO",USA,USA,1980-09-08,1,Q190486
+225,Melvin Calvin,Melvin Calvin,person,male,1911-04-08,"St. Paul, MN",USA,USA,1997-01-08,1,Q49347
+226,Max F. Perutz,Max Ferdinand Perutz,person,male,1914-05-19,Vienna,Austria,Austria,2002-02-06,1,Q78480
+227,John C. Kendrew,John Cowdery Kendrew,person,male,1917-03-24,Oxford,United Kingdom,United Kingdom,1997-08-23,1,Q232295
+228,Karl Ziegler,Karl Ziegler,person,male,1898-11-26,Helsa,Germany,Germany,1973-08-12,1,Q76624
+229,Giulio Natta,Giulio Natta,person,male,1903-02-26,Imperia,Italy,Italy,1979-05-02,1,Q234145
+230,Dorothy Crowfoot Hodgkin,Dorothy Crowfoot Hodgkin,person,female,1910-05-12,Cairo,Egypt,Egypt,1994-07-29,1,Q7487
+231,Robert B. Woodward,Robert Burns Woodward,person,male,1917-04-10,"Boston, MA",USA,USA,1979-07-08,1,Q232316
+232,Robert S. Mulliken,Robert S. Mulliken,person,male,1896-06-07,"Newburyport, MA",USA,USA,1986-10-31,1,Q233355
+233,Manfred Eigen,Manfred Eigen,person,male,1927-05-09,Bochum,Germany,Germany,2019-02-06,1,Q76600
+234,Ronald G.W. Norrish,Ronald George Wreyford Norrish,person,male,1897-11-09,Cambridge,United Kingdom,United Kingdom,1978-06-07,1,Q235834
+235,George Porter,George Porter,person,male,1920-12-06,Stainforth,United Kingdom,United Kingdom,2002-08-31,1,Q106762
+236,Lars Onsager,Lars Onsager,person,male,1903-11-27,Kristiania,Norway,Norway,1976-10-05,1,Q107405
+237,Derek Barton,Derek H. R. Barton,person,male,1918-09-08,Gravesend,United Kingdom,United Kingdom,1998-03-16,1,Q102419
+238,Odd Hassel,Odd Hassel,person,male,1897-05-17,Kristiania,Norway,Norway,1981-05-11,1,Q157212
+239,Luis Leloir,Luis F. Leloir,person,male,1906-09-06,Paris,France,France,1987-12-02,1,Q233985
+240,Gerhard Herzberg,Gerhard Herzberg,person,male,1904-12-25,Hamburg,Germany,Germany,1999-03-03,1,Q76602
+241,Christian Anfinsen,Christian B. Anfinsen,person,male,1916-03-26,"Monessen, PA",USA,USA,1995-05-14,1,Q102278
+242,Stanford Moore,Stanford Moore,person,male,1913-09-04,"Chicago, IL",USA,USA,1982-08-23,1,Q110952
+243,William H. Stein,William H. Stein,person,male,1911-06-25,"New York, NY",USA,USA,1980-02-02,1,Q156492
+244,Ernst Otto Fischer,Ernst Otto Fischer,person,male,1918-11-10,Munich,Germany,Germany,2007-07-23,1,Q44594
+245,Geoffrey Wilkinson,Geoffrey Wilkinson,person,male,1921-07-14,Todmorden,United Kingdom,United Kingdom,1996-09-26,1,Q274128
+246,Paul J. Flory,Paul J. Flory,person,male,1910-06-19,"Sterling, IL",USA,USA,1985-09-08,1,Q176351
+247,John Cornforth,John Warcup Cornforth,person,male,1917-09-07,Sydney,Australia,Australia,2013-12-08,1,Q135154
+248,Vladimir Prelog,Vladimir Prelog,person,male,1906-07-23,Sarajevo,Austria-Hungary,Bosnia and Herzegovina,1998-01-07,1,Q83501
+249,William Lipscomb,William N. Lipscomb,person,male,1919-12-09,"Cleveland, OH",USA,USA,2011-04-14,1,Q110935
+250,Ilya Prigogine,Ilya Romanovich Prigogine,person,male,1917-01-25,Moscow,Russia,Russia,2003-05-28,1,Q183509
+251,Peter Mitchell,Peter D. Mitchell,person,male,1920-09-29,Mitcham,United Kingdom,United Kingdom,1992-04-10,1,Q207992
+252,Herbert C. Brown,Herbert C. Brown,person,male,1912-05-22,London,United Kingdom,United Kingdom,2004-12-19,1,Q102406
+253,Georg Wittig,Georg Wittig,person,male,1897-06-16,Berlin,Germany,Germany,1987-08-26,1,Q77171
+254,Paul Berg,Paul Berg,person,male,1926-06-30,"New York, NY",USA,USA,2023-02-15,1,Q102379
+255,Walter Gilbert,Walter Gilbert,person,male,1932-03-21,"Boston, MA",USA,USA,,1,Q217486
+257,Kenichi Fukui,Kenichi Fukui,person,male,1918-10-04,Nara,Japan,Japan,1998-01-09,1,Q217734
+258,Roald Hoffmann,Roald Hoffmann,person,male,1937-07-18,Zloczov,Poland,Ukraine,,1,Q273279
+259,Aaron Klug,Aaron Klug,person,male,1926-08-11,Zelvas,Lithuania,Lithuania,2018-11-20,1,Q190626
+260,Henry Taube,Henry Taube,person,male,1915-11-30,Neudorf,Canada,Canada,2005-11-16,1,Q235983
+261,Bruce Merrifield,Robert Bruce Merrifield,person,male,1921-07-15,"Fort Worth, TX",USA,USA,2006-05-14,1,Q224153
+262,Herbert A. Hauptman,Herbert A. Hauptman,person,male,1917-02-14,"New York, NY",USA,USA,2011-10-23,1,Q107422
+263,Jerome Karle,Jerome Karle,person,male,1918-06-18,"New York, NY",USA,USA,2013-06-06,1,Q106733
+264,Dudley R. Herschbach,Dudley R. Herschbach,person,male,1932-06-18,"San José, CA",USA,USA,,1,Q243196
+265,Yuan T. Lee,Yuan T. Lee,person,male,1936-11-19,Hsinchu,Taiwan,Taiwan,,1,Q243190
+266,John C. Polanyi,John C. Polanyi,person,male,1929-01-23,Berlin,Germany,Germany,,1,Q237825
+267,Donald J. Cram,Donald J. Cram,person,male,1919-04-22,"Chester, VT",USA,USA,2001-06-17,1,Q135151
+268,Jean-Marie Lehn,Jean-Marie Lehn,person,male,1939-09-30,Rosheim,France,France,,1,Q107690
+269,Charles J. Pedersen,Charles J. Pedersen,person,male,1904-10-03,Pusan,Korea,South Korea,1989-10-26,1,Q244998
+270,Johann Deisenhofer,Johann Deisenhofer,person,male,1943-09-30,Zusamaltheim,Germany,Germany,,1,Q76612
+271,Robert Huber,Robert Huber,person,male,1937-02-20,Munich,Germany,Germany,,1,Q76623
+272,Hartmut Michel,Hartmut Michel,person,male,1948-07-18,Ludwigsburg,West Germany,Germany,,1,Q77086
+273,Sidney Altman,Sidney Altman,person,male,1939-05-07,Montreal,Canada,Canada,2022-04-05,1,Q102266
+274,Thomas R. Cech,Thomas R. Cech,person,male,1947-12-08,"Chicago, IL",USA,USA,,1,Q135180
+275,Elias James Corey,Elias James Corey,person,male,1928-07-12,"Methuen, MA",USA,USA,,1,Q135171
+276,Richard R. Ernst,Richard R. Ernst,person,male,1933-08-14,Winterthur,Switzerland,Switzerland,2021-06-04,1,Q122272
+277,Rudolph A. Marcus,Rudolph A. Marcus,person,male,1923-07-21,Montreal,Canada,Canada,2026-07-16,1,Q239067
+278,Kary B. Mullis,Kary B. Mullis,person,male,1944-12-28,"Lenoir, NC",USA,USA,2019-08-07,1,Q157224
+279,Michael Smith,Michael Smith,person,male,1932-04-26,Blackpool,United Kingdom,United Kingdom,2000-10-04,1,Q232289
+280,George A. Olah,George A. Olah,person,male,1927-05-22,Budapest,Hungary,Hungary,2017-03-08,1,Q192603
+281,Paul J. Crutzen,Paul J. Crutzen,person,male,1933-12-03,Amsterdam,the Netherlands,the Netherlands,2021-01-28,1,Q135139
+282,Mario J. Molina,Mario J. Molina,person,male,1943-03-19,Mexico City,Mexico,Mexico,2020-10-07,1,Q19045
+283,F. Sherwood Rowland,F. Sherwood Rowland,person,male,1927-06-28,"Delaware, OH",USA,USA,2012-03-10,1,Q111190
+284,Robert F. Curl Jr.,Robert F. Curl Jr.,person,male,1933-08-23,"Alice, TX",USA,USA,2022-07-03,1,Q110930
+285,Sir Harold Kroto,Sir Harold W. Kroto,person,male,1939-10-07,"Wisbech, Cambridgeshire",United Kingdom,United Kingdom,2016-04-30,1,Q157250
+286,Richard E. Smalley,Richard E. Smalley,person,male,1943-06-06,"Akron, OH",USA,USA,2005-10-28,1,Q106746
+287,Paul D. Boyer,Paul D. Boyer,person,male,1918-07-31,"Provo, UT",USA,USA,2018-06-02,1,Q102395
+288,John E. Walker,John E. Walker,person,male,1941-01-07,Halifax,United Kingdom,United Kingdom,,1,Q235184
+289,Jens C. Skou,Jens C. Skou,person,male,1918-10-08,Lemvig,Denmark,Denmark,2018-05-28,1,Q1687170
+290,Walter Kohn,Walter Kohn,person,male,1923-03-09,Vienna,Austria,Austria,2016-04-19,1,Q78510
+291,John Pople,John A. Pople,person,male,1925-10-31,Burnham-on-Sea,United Kingdom,United Kingdom,2004-03-15,1,Q233973
+292,Ahmed Zewail,Ahmed H. Zewail,person,male,1946-02-26,Damanhur,Egypt,Egypt,2016-08-02,1,Q106624
+293,Emil von Behring,Emil Adolf von Behring,person,male,1854-03-15,Hansdorf,Prussia,Poland,1917-03-31,1,Q76425
+294,Ronald Ross,Ronald Ross,person,male,1857-05-13,Almora,India,India,1932-09-16,1,Q102034
+295,Niels Ryberg Finsen,Niels Ryberg Finsen,person,male,1860-12-15,Thorshavn,Faroe Islands (Denmark),Faroe Islands (Denmark),1904-09-24,1,Q182964
+296,Ivan Pavlov,Ivan Petrovich Pavlov,person,male,1849-09-14,Ryazan,Russia,Russia,1936-02-27,1,Q42985
+297,Robert Koch,Robert Koch,person,male,1843-12-11,Clausthal,Germany,Germany,1910-05-27,1,Q37193
+298,Camillo Golgi,Camillo Golgi,person,male,1843-07-07,Corteno,Italy,Italy,1926-01-21,1,Q150630
+299,Santiago Ramón y Cajal,Santiago Ramón y Cajal,person,male,1852-05-01,Petilla de Aragón,Spain,Spain,1934-10-17,1,Q150526
+300,Alphonse Laveran,Charles Louis Alphonse Laveran,person,male,1845-06-18,Paris,France,France,1922-05-18,1,Q189006
+301,Ilya Mechnikov,Ilya Ilyich Mechnikov,person,male,1845-05-15,Kharkov,Russian Empire,Ukraine,1916-07-15,1,Q172254
+302,Paul Ehrlich,Paul Ehrlich,person,male,1854-03-14,Strehlen,Prussia,Poland,1915-08-20,1,Q57089
+303,Theodor Kocher,Emil Theodor Kocher,person,male,1841-08-25,Bern,Switzerland,Switzerland,1917-07-27,1,Q115478
+304,Albrecht Kossel,Albrecht Kossel,person,male,1853-09-16,Rostock,Mecklenburg,Germany,1927-07-05,1,Q57128
+305,Allvar Gullstrand,Allvar Gullstrand,person,male,1862-06-05,Landskrona,Sweden,Sweden,1930-07-28,1,Q192651
+306,Alexis Carrel,Alexis Carrel,person,male,1873-06-28,Sainte-Foy-lès-Lyon,France,France,1944-11-05,1,Q185777
+307,Charles Richet,Charles Robert Richet,person,male,1850-08-26,Paris,France,France,1935-12-04,1,Q214851
+308,Robert Bárány,Robert Bárány,person,male,1876-04-22,Vienna,Austria,Austria,1936-04-08,1,Q78478
+309,Jules Bordet,Jules Bordet,person,male,1870-06-13,Soignies,Belgium,Belgium,1961-04-06,1,Q211787
+310,August Krogh,Schack August Steenberg Krogh,person,male,1874-11-15,Grenå,Denmark,Denmark,1949-09-13,1,Q152187
+311,Archibald V. Hill,Archibald Vivian Hill,person,male,1886-09-26,Bristol,United Kingdom,United Kingdom,1977-06-03,1,Q155375
+312,Otto Meyerhof,Otto Fritz Meyerhof,person,male,1884-04-12,Hanover,Germany,Germany,1951-10-06,1,Q57132
+313,Frederick G. Banting,Frederick Grant Banting,person,male,1891-11-14,Alliston,Canada,Canada,1941-02-21,1,Q180350
+314,John Macleod,John James Rickard Macleod,person,male,1876-09-06,Cluny,Scotland,Scotland,1935-03-16,1,Q232024
+315,Willem Einthoven,Willem Einthoven,person,male,1860-05-21,Semarang,"Java, Dutch East Indies",Indonesia,1927-09-29,1,Q189488
+316,Johannes Fibiger,Johannes Andreas Grib Fibiger,person,male,1867-04-23,Silkeborg,Denmark,Denmark,1928-01-30,1,Q216324
+317,Julius Wagner-Jauregg,Julius Wagner-Jauregg,person,male,1857-03-07,Wels,Austria,Austria,1940-09-27,1,Q78479
+318,Charles Nicolle,Charles Jules Henri Nicolle,person,male,1866-09-21,Rouen,France,France,1936-02-28,1,Q233965
+319,Christiaan Eijkman,Christiaan Eijkman,person,male,1858-08-11,Nijkerk,the Netherlands,the Netherlands,1930-11-05,1,Q107609
+320,Sir Frederick Hopkins,Sir Frederick Gowland Hopkins,person,male,1861-06-20,Eastbourne,United Kingdom,United Kingdom,1947-05-16,1,Q233976
+321,Karl Landsteiner,Karl Landsteiner,person,male,1868-06-14,Vienna,Austrian Empire,Austria,1943-06-26,1,Q84405
+322,Otto Warburg,Otto Heinrich Warburg,person,male,1883-10-08,Freiburg im Breisgau,Germany,Germany,1970-08-01,1,Q76464
+323,Sir Charles Sherrington,Sir Charles Scott Sherrington,person,male,1857-11-27,London,United Kingdom,United Kingdom,1952-03-04,1,Q213504
+324,Edgar Adrian,Edgar Douglas Adrian,person,male,1889-11-30,London,United Kingdom,United Kingdom,1977-08-08,1,Q231292
+325,Thomas H. Morgan,Thomas Hunt Morgan,person,male,1866-09-25,"Lexington, KY",USA,USA,1945-12-04,1,Q177681
+326,George H. Whipple,George Hoyt Whipple,person,male,1878-08-28,"Ashland, NH",USA,USA,1976-02-01,1,Q273238
+327,George R. Minot,George Richards Minot,person,male,1885-12-02,"Boston, MA",USA,USA,1950-02-25,1,Q245000
+328,William P. Murphy,William Parry Murphy,person,male,1892-02-06,"Stoughton, WI",USA,USA,1987-10-09,1,Q80323
+329,Hans Spemann,Hans Spemann,person,male,1869-06-27,Stuttgart,Württemberg,Germany,1941-09-12,1,Q57568
+330,Sir Henry Dale,Sir Henry Hallett Dale,person,male,1875-06-09,London,United Kingdom,United Kingdom,1968-07-23,1,Q72194
+331,Otto Loewi,Otto Loewi,person,male,1873-06-03,Frankfurt-on-the-Main,Germany,Germany,1961-12-25,1,Q77173
+332,Albert Szent-Györgyi,Albert von Szent-Györgyi Nagyrápolt,person,male,1893-09-16,Budapest,Austria-Hungary,Hungary,1986-10-22,1,Q180468
+333,Corneille Heymans,Corneille Jean François Heymans,person,male,1892-03-28,Ghent,Belgium,Belgium,1968-07-18,1,Q156482
+334,Gerhard Domagk,Gerhard Domagk,person,male,1895-10-30,Lagow,Germany,Poland,1964-04-24,1,Q57192
+335,Henrik Dam,Henrik Carl Peter Dam,person,male,1895-02-21,Copenhagen,Denmark,Denmark,1976-04-17,1,Q190501
+336,Edward A. Doisy,Edward Adelbert Doisy,person,male,1893-11-13,"Hume, IL",USA,USA,1986-10-23,1,Q230612
+337,Joseph Erlanger,Joseph Erlanger,person,male,1874-01-05,"San Francisco, CA",USA,USA,1965-12-05,1,Q243532
+338,Herbert S. Gasser,Herbert Spencer Gasser,person,male,1888-07-05,"Platteville, WI",USA,USA,1963-05-11,1,Q273201
+339,Sir Alexander Fleming,Sir Alexander Fleming,person,male,1881-08-06,Lochfield,Scotland,Scotland,1955-03-11,1,Q37064
+340,Ernst B. Chain,Ernst Boris Chain,person,male,1906-06-19,Berlin,Germany,Germany,1979-08-12,1,Q58054
+341,Sir Howard Florey,Sir Howard Walter Florey,person,male,1898-09-24,Adelaide,Australia,Australia,1968-02-21,1,Q137106
+342,Hermann J. Muller,Hermann Joseph Muller,person,male,1890-12-21,"New York, NY",USA,USA,1967-04-05,1,Q83598
+343,Carl Cori,Carl Ferdinand Cori,person,male,1896-12-05,Prague,Austria-Hungary,Czech Republic,1984-10-20,1,Q78501
+344,Gerty Cori,"Gerty Theresa Cori, née Radnitz",person,female,1896-08-15,Prague,Austria-Hungary,Czech Republic,1957-10-26,1,Q204733
+345,Bernardo Houssay,Bernardo Alberto Houssay,person,male,1887-04-10,Buenos Aires,Argentina,Argentina,1971-09-21,1,Q237160
+346,Paul Müller,Paul Hermann Müller,person,male,1899-01-12,Olten,Switzerland,Switzerland,1965-10-12,1,Q115475
+347,Walter Hess,Walter Rudolf Hess,person,male,1881-03-17,Frauenfeld,Switzerland,Switzerland,1973-08-12,1,Q115470
+348,Egas Moniz,António Caetano de Abreu Freire Egas Moniz,person,male,1874-11-29,Avanca,Portugal,Portugal,1955-12-13,1,Q273219
+349,Edward C. Kendall,Edward Calvin Kendall,person,male,1886-03-08,"South Norwalk, CT",USA,USA,1972-05-04,1,Q110101
+350,Tadeus Reichstein,Tadeus Reichstein,person,male,1897-07-20,Wloclawek,Poland,Poland,1996-08-01,1,Q115490
+351,Philip S. Hench,Philip Showalter Hench,person,male,1896-02-28,"Pittsburgh, PA",USA,USA,1965-03-30,1,Q235651
+352,Max Theiler,Max Theiler,person,male,1899-01-30,Pretoria,South Africa,South Africa,1972-08-11,1,Q46928
+353,Selman A. Waksman,Selman Abraham Waksman,person,male,1888-07-22,Priluka,Russian Empire,Ukraine,1973-08-16,1,Q232308
+354,Hans Krebs,Hans Adolf Krebs,person,male,1900-08-25,Hildesheim,Germany,Germany,1981-11-22,1,Q57191
+355,Fritz Lipmann,Fritz Albert Lipmann,person,male,1899-06-12,Koenigsberg,Germany,Russia,1986-07-24,1,Q77104
+356,John F. Enders,John Franklin Enders,person,male,1897-02-10,"West Hartford, CT",USA,USA,1985-09-08,1,Q312961
+357,Thomas H. Weller,Thomas Huckle Weller,person,male,1915-06-15,"Ann Arbor, MI",USA,USA,2008-08-23,1,Q310131
+358,Frederick C. Robbins,Frederick Chapman Robbins,person,male,1916-08-25,"Auburn, AL",USA,USA,2003-08-04,1,Q309885
+359,Hugo Theorell,Axel Hugo Theodor Theorell,person,male,1903-07-06,Linköping,Sweden,Sweden,1982-08-15,1,Q156480
+360,André F. Cournand,André Frédéric Cournand,person,male,1895-09-24,Paris,France,France,1988-02-19,1,Q271757
+361,Werner Forssmann,Werner Forssmann,person,male,1904-08-29,Berlin,Germany,Germany,1979-06-01,1,Q77152
+362,Dickinson W. Richards,Dickinson W. Richards,person,male,1895-10-30,"Orange, NJ",USA,USA,1973-02-23,1,Q312963
+363,Daniel Bovet,Daniel Bovet,person,male,1907-03-23,Neuchâtel,Switzerland,Switzerland,1992-04-08,1,Q115448
+364,George Beadle,George Wells Beadle,person,male,1903-10-22,"Wahoo, NE",USA,USA,1989-06-09,1,Q238739
+365,Edward Tatum,Edward Lawrie Tatum,person,male,1909-12-14,"Boulder, CO",USA,USA,1975-11-05,1,Q237499
+366,Joshua Lederberg,Joshua Lederberg,person,male,1925-05-23,"Montclair, NJ",USA,USA,2008-02-02,1,Q218823
+367,Severo Ochoa,Severo Ochoa,person,male,1905-09-24,Luarca,Spain,Spain,1993-11-01,1,Q233957
+368,Arthur Kornberg,Arthur Kornberg,person,male,1918-03-03,"Brooklyn, NY",USA,USA,2007-10-26,1,Q295678
+369,Sir Frank Macfarlane Burnet,Sir Frank Macfarlane Burnet,person,male,1899-09-03,Traralgon,Australia,Australia,1985-08-31,1,Q193550
+370,Peter Medawar,Peter Brian Medawar,person,male,1915-02-28,Rio de Janeiro,Brazil,Brazil,1987-10-02,1,Q214209
+371,Georg von Békésy,Georg von Békésy,person,male,1899-06-03,Budapest,Hungary,Hungary,1972-06-13,1,Q238716
+372,Francis Crick,Francis Harry Compton Crick,person,male,1916-06-08,Northampton,United Kingdom,United Kingdom,2004-07-28,1,Q123280
+373,James Watson,James Dewey Watson,person,male,1928-04-06,"Chicago, IL",USA,USA,2025-11-06,1,Q83333
+374,Maurice Wilkins,Maurice Hugh Frederick Wilkins,person,male,1916-12-15,Pongaroa,New Zealand,New Zealand,2004-10-05,1,Q184659
+375,Sir John Eccles,Sir John Carew Eccles,person,male,1903-01-27,Melbourne,Australia,Australia,1997-05-02,1,Q273223
+376,Alan Hodgkin,Alan Lloyd Hodgkin,person,male,1914-02-05,Banbury,United Kingdom,United Kingdom,1998-12-20,1,Q193650
+377,Andrew Huxley,Andrew Fielding Huxley,person,male,1917-11-22,Hampstead,United Kingdom,United Kingdom,2012-05-30,1,Q104607
+378,Konrad Bloch,Konrad Bloch,person,male,1912-01-21,Neisse,Germany,Poland,2000-10-15,1,Q35698
+379,Feodor Lynen,Feodor Lynen,person,male,1911-04-06,Munich,Germany,Germany,1979-08-06,1,Q44597
+380,François Jacob,François Jacob,person,male,1920-06-17,Nancy,France,France,2013-04-19,1,Q218311
+381,André Lwoff,André Lwoff,person,male,1902-05-08,Ainay-le-Château,France,France,1994-09-30,1,Q223309
+382,Jacques Monod,Jacques Monod,person,male,1910-02-09,Paris,France,France,1976-05-31,1,Q231402
+383,Peyton Rous,Peyton Rous,person,male,1879-10-05,"Baltimore, MD",USA,USA,1970-02-16,1,Q298707
+384,Charles B. Huggins,Charles Brenton Huggins,person,male,1901-09-22,"Halifax, Nova Scotia",Canada,Canada,1997-01-12,1,Q155371
+385,Ragnar Granit,Ragnar Granit,person,male,1900-10-30,Helsinki,Russian Empire,Finland,1991-03-12,1,Q217722
+386,Keffer Hartline,Haldan Keffer Hartline,person,male,1903-12-22,"Bloomsburg, PA",USA,USA,1983-03-17,1,Q309879
+387,George Wald,George Wald,person,male,1906-11-18,"New York, NY",USA,USA,1997-04-12,1,Q295724
+388,Robert W. Holley,Robert W. Holley,person,male,1922-01-28,"Urbana, IL",USA,USA,1993-02-11,1,Q108891
+389,H. Gobind Khorana,Har Gobind Khorana,person,male,1922-01-09,Raipur,India,India,2011-11-09,1,Q107462
+390,Marshall W. Nirenberg,Marshall W. Nirenberg,person,male,1927-04-10,"New York, NY",USA,USA,2010-01-15,1,Q110060
+391,Max Delbrück,Max Delbrück,person,male,1906-09-04,Berlin,Germany,Germany,1981-03-09,1,Q76807
+392,Alfred D. Hershey,Alfred D. Hershey,person,male,1908-12-04,"Owosso, MI",USA,USA,1997-05-22,1,Q271703
+393,Salvador E. Luria,Salvador E. Luria,person,male,1912-08-13,Turin,Italy,Italy,1991-02-06,1,Q205667
+394,Sir Bernard Katz,Sir Bernard Katz,person,male,1911-03-26,Leipzig,Germany,Germany,2003-04-20,1,Q4517
+395,Ulf von Euler,Ulf von Euler,person,male,1905-02-07,Stockholm,Sweden,Sweden,1983-03-09,1,Q237142
+396,Julius Axelrod,Julius Axelrod,person,male,1912-05-30,"New York, NY",USA,USA,2004-12-29,1,Q110106
+397,"Earl W. Sutherland, Jr.","Earl W. Sutherland, Jr.",person,male,1915-11-19,"Burlingame, KS",USA,USA,1974-03-09,1,Q68118
+398,Gerald M. Edelman,Gerald M. Edelman,person,male,1929-07-01,"New York, NY",USA,USA,2014-05-17,1,Q271766
+399,Rodney R. Porter,Rodney R. Porter,person,male,1917-10-08,Newton-le-Willows,United Kingdom,United Kingdom,1985-09-06,1,Q295700
+400,Karl von Frisch,Karl von Frisch,person,male,1886-11-20,Vienna,Austria,Austria,1982-06-12,1,Q60060
+401,Konrad Lorenz,Konrad Lorenz,person,male,1903-11-07,Vienna,Austria,Austria,1989-02-27,1,Q78496
+402,Nikolaas Tinbergen,Nikolaas Tinbergen,person,male,1907-04-15,the Hague,the Netherlands,the Netherlands,1988-12-21,1,Q153890
+403,Albert Claude,Albert Claude,person,male,1898-08-24,Longlier,Belgium,Belgium,1983-05-22,1,Q233943
+404,Christian de Duve,Christian de Duve,person,male,1917-10-02,Thames Ditton,United Kingdom,United Kingdom,2013-05-04,1,Q234590
+405,George E. Palade,George E. Palade,person,male,1912-11-19,Iasi,Romania,Romania,2008-10-07,1,Q219718
+406,David Baltimore,David Baltimore,person,male,1938-03-07,"New York, NY",USA,USA,2025-09-06,1,Q234949
+407,Renato Dulbecco,Renato Dulbecco,person,male,1914-02-22,Catanzaro,Italy,Italy,2012-02-19,1,Q109553
+408,Howard M. Temin,Howard Martin Temin,person,male,1934-12-10,"Philadelphia, PA",USA,USA,1994-02-09,1,Q243536
+409,Baruch S. Blumberg,Baruch S. Blumberg,person,male,1925-07-28,"New York, NY",USA,USA,2011-04-05,1,Q105830
+410,D. Carleton Gajdusek,D. Carleton Gajdusek,person,male,1923-09-09,"Yonkers, NY",USA,USA,2008-12-12,1,Q108576
+411,Roger Guillemin,Roger Guillemin,person,male,1924-01-11,Dijon,France,France,2024-02-21,1,Q242169
+412,Andrew V. Schally,Andrew V. Schally,person,male,1926-11-30,Wilno,Poland,Lithuania,2024-10-17,1,Q141147
+413,Rosalyn Yalow,Rosalyn Yalow,person,female,1921-07-19,"New York, NY",USA,USA,2011-05-30,1,Q107402
+414,Werner Arber,Werner Arber,person,male,1929-06-03,Gränichen,Switzerland,Switzerland,,1,Q115495
+415,Daniel Nathans,Daniel Nathans,person,male,1928-10-30,"Wilmington, DE",USA,USA,1999-11-16,1,Q295706
+416,Hamilton O. Smith,Hamilton O. Smith,person,male,1931-08-23,"New York, NY",USA,USA,2025-10-25,1,Q108896
+417,Allan M. Cormack,Allan M. Cormack,person,male,1924-02-23,Johannesburg,South Africa,South Africa,1998-05-07,1,Q223542
+418,Godfrey N. Hounsfield,Godfrey N. Hounsfield,person,male,1919-08-28,Newark,United Kingdom,United Kingdom,2004-08-12,1,Q273769
+419,Baruj Benacerraf,Baruj Benacerraf,person,male,1920-10-29,Caracas,Venezuela,Venezuela,2011-08-02,1,Q234701
+420,Jean Dausset,Jean Dausset,person,male,1916-10-19,Toulouse,France,France,2009-06-06,1,Q152760
+421,George D. Snell,George D. Snell,person,male,1903-12-19,"Bradford, MA",USA,USA,1996-06-06,1,Q295666
+422,Roger W. Sperry,Roger W. Sperry,person,male,1913-08-20,"Hartford, CT",USA,USA,1994-04-17,1,Q232305
+423,David H. Hubel,David H. Hubel,person,male,1926-02-27,"Windsor, ON",Canada,Canada,2013-09-22,1,Q295644
+424,Torsten N. Wiesel,Torsten N. Wiesel,person,male,1924-06-03,Uppsala,Sweden,Sweden,,1,Q271421
+425,Sune K. Bergström,Sune K. Bergström,person,male,1916-01-10,Stockholm,Sweden,Sweden,2004-08-15,1,Q295696
+426,Bengt I. Samuelsson,Bengt I. Samuelsson,person,male,1934-05-21,Halmstad,Sweden,Sweden,2024-07-05,1,Q295768
+427,John R. Vane,John R. Vane,person,male,1927-03-29,Tardebigg,United Kingdom,United Kingdom,2004-11-19,1,Q309971
+428,Barbara McClintock,Barbara McClintock,person,female,1902-06-16,"Hartford, CT",USA,USA,1992-09-02,1,Q199654
+429,Niels K. Jerne,Niels K. Jerne,person,male,1911-12-23,London,United Kingdom,United Kingdom,1994-10-07,1,Q309876
+430,Georges J.F. Köhler,Georges J.F. Köhler,person,male,1946-04-17,Munich,Germany,Germany,1995-03-01,1,Q77160
+431,César Milstein,César Milstein,person,male,1927-10-08,Bahia Blanca,Argentina,Argentina,2002-03-24,1,Q155525
+432,Michael S. Brown,Michael S. Brown,person,male,1941-04-13,"New York, NY",USA,USA,,1,Q295684
+433,Joseph L. Goldstein,Joseph L. Goldstein,person,male,1940-04-18,"Sumter, SC",USA,USA,,1,Q271424
+434,Stanley Cohen,Stanley Cohen,person,male,1922-11-17,"Brooklyn, NY",USA,USA,2020-02-05,1,Q232299
+435,Rita Levi-Montalcini,Rita Levi-Montalcini,person,female,1909-04-22,Turin,Italy,Italy,2012-12-30,1,Q185007
+436,Susumu Tonegawa,Susumu Tonegawa,person,male,1939-09-05,Nagoya,Japan,Japan,2026-07-11,1,Q108602
+437,Sir James W. Black,Sir James W. Black,person,male,1924-06-14,Uddingston,Scotland,Scotland,2010-03-21,1,Q110974
+438,Gertrude B. Elion,Gertrude B. Elion,person,female,1918-01-23,"New York, NY",USA,USA,1999-02-21,1,Q35703
+439,George H. Hitchings,George H. Hitchings,person,male,1905-04-18,"Hoquiam, WA",USA,USA,1998-02-27,1,Q310487
+440,J. Michael Bishop,J. Michael Bishop,person,male,1936-02-22,"York, PA",USA,USA,2026-03-20,1,Q311358
+441,Harold E. Varmus,Harold E. Varmus,person,male,1939-12-18,"Oceanside, NY",USA,USA,,1,Q295691
+442,Joseph E. Murray,Joseph E. Murray,person,male,1919-04-01,"Milford, MA",USA,USA,2012-11-26,1,Q192282
+443,E. Donnall Thomas,E. Donnall Thomas,person,male,1920-03-15,"Mart, TX",USA,USA,2012-10-20,1,Q310485
+444,Erwin Neher,Erwin Neher,person,male,1944-03-20,Landsberg,Germany,Germany,,1,Q77126
+445,Bert Sakmann,Bert Sakmann,person,male,1942-06-12,Stuttgart,Germany,Germany,,1,Q77081
+446,Edmond H. Fischer,Edmond H. Fischer,person,male,1920-04-06,Shanghai,China,China,2021-08-27,1,Q109726
+447,Edwin G. Krebs,Edwin G. Krebs,person,male,1918-06-06,"Lansing, IA",USA,USA,2009-12-21,1,Q109731
+448,Richard J. Roberts,Richard J. Roberts,person,male,1943-09-06,Derby,United Kingdom,United Kingdom,,1,Q309816
+449,Phillip A. Sharp,Phillip A. Sharp,person,male,1944-06-06,"Falmouth, KY",USA,USA,,1,Q312977
+450,Alfred G. Gilman,Alfred G. Gilman,person,male,1941-07-01,"New Haven, CT",USA,USA,2015-12-23,1,Q296423
+451,Martin Rodbell,Martin Rodbell,person,male,1925-12-01,"Baltimore, MD",USA,USA,1998-12-07,1,Q60031
+452,Edward B. Lewis,Edward B. Lewis,person,male,1918-05-20,"Wilkes-Barre, PA",USA,USA,2004-07-21,1,Q274123
+453,Christiane Nüsslein-Volhard,Christiane Nüsslein-Volhard,person,female,1942-10-20,Magdeburg,Germany,Germany,,1,Q77174
+454,Eric F. Wieschaus,Eric F. Wieschaus,person,male,1947-06-08,"South Bend, IN",USA,USA,,1,Q301438
+455,Peter C. Doherty,Peter C. Doherty,person,male,1940-10-15,Brisbane,Australia,Australia,,1,Q309814
+456,Rolf M. Zinkernagel,Rolf M. Zinkernagel,person,male,1944-01-06,Basel,Switzerland,Switzerland,,1,Q116064
+457,Stanley B. Prusiner,Stanley B. Prusiner,person,male,1942-05-28,"Des Moines, IA",USA,USA,,1,Q155380
+458,Robert F. Furchgott,Robert F. Furchgott,person,male,1916-06-04,"Charleston, SC",USA,USA,2009-05-19,1,Q108880
+459,Louis J. Ignarro,Louis J. Ignarro,person,male,1941-05-31,"Brooklyn, NY",USA,USA,,1,Q309820
+460,Ferid Murad,Ferid Murad,person,male,1936-09-14,"Whiting, IN",USA,USA,2023-09-04,1,Q295999
+461,Günter Blobel,Günter Blobel,person,male,1936-05-21,Waltersdorf,Germany,Poland,2018-02-18,1,Q60108
+462,Henry Dunant,Jean Henry Dunant,person,male,1828-05-08,Geneva,Switzerland,Switzerland,1910-10-30,1,Q12091
+463,Frédéric Passy,Frédéric Passy,person,male,1822-05-20,Paris,France,France,1912-06-12,1,Q180409
+464,Élie Ducommun,Élie Ducommun,person,male,1833-02-19,Geneva,Switzerland,Switzerland,1906-12-07,1,Q122368
+465,Albert Gobat,Charles Albert Gobat,person,male,1843-05-21,Tramelan,Switzerland,Switzerland,1914-03-16,1,Q179458
+466,Randal Cremer,William Randal Cremer,person,male,1828-03-18,Fareham,United Kingdom,United Kingdom,1908-07-22,1,Q189841
+467,Institute of International Law,,organization,,1873-00-00,Ghent,Belgium,Belgium,,1,Q115095
+468,Bertha von Suttner,"Baroness Bertha Sophie Felicita von Suttner, née Countess Kinsky von Chinic und Tettau",person,female,1843-06-09,Prague,Austrian Empire,Czech Republic,1914-06-21,1,Q18456
+470,Theodore Roosevelt,Theodore Roosevelt Jr.,person,male,1858-10-27,"New York, NY",USA,USA,1919-01-06,1,Q33866
+471,Ernesto Teodoro Moneta,Ernesto Teodoro Moneta,person,male,1833-09-20,Milan,Austrian Empire,Italy,1918-02-10,1,Q12086
+472,Louis Renault,Louis Renault,person,male,1843-05-21,Autun,France,France,1918-02-08,1,Q230814
+473,Klas Pontus Arnoldson,Klas Pontus Arnoldson,person,male,1844-10-27,Gothenburg,Sweden,Sweden,1916-02-20,1,Q192618
+474,Fredrik Bajer,Fredrik Bajer,person,male,1837-04-21,Næstved,Denmark,Denmark,1922-01-22,1,Q191016
+475,Auguste Beernaert,Auguste Marie François Beernaert,person,male,1829-07-26,Ostend,Belgium,Belgium,1912-10-06,1,Q202049
+476,Paul Henri d'Estournelles de Constant,"Paul Henri Benjamin Balluet d'Estournelles de Constant, Baron de Constant de Rebecque",person,male,1852-11-22,La Flèche,France,France,1924-05-15,1,Q238731
+477,Permanent International Peace Bureau,,organization,,1891-00-00,Bern,Switzerland,Switzerland,,1,Q252420
+478,Tobias Asser,Tobias Michael Carel Asser,person,male,1838-04-28,Amsterdam,the Netherlands,the Netherlands,1913-07-29,1,Q216872
+479,Alfred Fried,Alfred Hermann Fried,person,male,1864-11-11,Vienna,Austria,Austria,1921-05-04,1,Q78488
+480,Elihu Root,Elihu Root,person,male,1845-02-15,"Clinton, NY",USA,USA,1937-02-07,1,Q220619
+481,Henri La Fontaine,Henri La Fontaine,person,male,1854-04-22,Brussels,Belgium,Belgium,1943-05-14,1,Q190894
+482,International Committee of the Red Cross,,organization,,1863-00-00,Geneva,Switzerland,Switzerland,,3,Q5987345
+483,Woodrow Wilson,Thomas Woodrow Wilson,person,male,1856-12-28,"Staunton, VA",USA,USA,1924-02-03,1,Q34296
+484,Léon Bourgeois,Léon Victor Auguste Bourgeois,person,male,1851-05-21,Paris,France,France,1925-09-29,1,Q217706
+485,Hjalmar Branting,Karl Hjalmar Branting,person,male,1860-11-23,Stockholm,Sweden,Sweden,1925-02-24,1,Q53620
+486,Christian Lange,Christian Lous Lange,person,male,1869-09-17,Stavanger,Norway,Norway,1938-12-11,1,Q206446
+487,Fridtjof Nansen,Fridtjof Nansen,person,male,1861-10-10,Kristiania,Norway,Norway,1930-05-13,1,Q72292
+488,Sir Austen Chamberlain,Sir Austen Chamberlain,person,male,1863-10-16,Birmingham,United Kingdom,United Kingdom,1937-03-16,1,Q188999
+489,Charles G. Dawes,Charles Gates Dawes,person,male,1865-08-27,"Marietta, OH",USA,USA,1951-04-23,1,Q184565
+490,Aristide Briand,Aristide Briand,person,male,1862-03-28,Nantes,France,France,1932-03-07,1,Q179888
+491,Gustav Stresemann,Gustav Stresemann,person,male,1878-05-10,Berlin,Germany,Germany,1929-10-03,1,Q103955
+492,Ferdinand Buisson,Ferdinand Buisson,person,male,1841-12-20,Paris,France,France,1932-02-16,1,Q273607
+493,Ludwig Quidde,Ludwig Quidde,person,male,1858-03-23,Bremen,Germany,Germany,1941-03-04,1,Q76696
+494,Frank B. Kellogg,Frank Billings Kellogg,person,male,1856-12-22,"Potsdam, NY",USA,USA,1937-12-21,1,Q193009
+495,Nathan Söderblom,Lars Olof Jonathan (Nathan) Söderblom,person,male,1866-01-15,Trönö,Sweden,Sweden,1931-07-12,1,Q159723
+496,Jane Addams,Jane Addams,person,female,1860-09-06,"Cedarville, IL",USA,USA,1935-05-21,1,Q180989
+497,Nicholas Murray Butler,Nicholas Murray Butler,person,male,1862-04-02,"Elizabeth, NJ",USA,USA,1947-12-07,1,Q271517
+498,Sir Norman Angell,Sir Norman Angell (Ralph Lane),person,male,1872-12-26,Holbeach,United Kingdom,United Kingdom,1967-10-07,1,Q272224
+499,Arthur Henderson,Arthur Henderson,person,male,1863-09-13,Glasgow,Scotland,Scotland,1935-10-20,1,Q208665
+500,Carl von Ossietzky,Carl von Ossietzky,person,male,1889-10-03,Hamburg,Germany,Germany,1938-05-04,1,Q76358
+501,Carlos Saavedra Lamas,Carlos Saavedra Lamas,person,male,1878-11-01,Buenos Aires,Argentina,Argentina,1959-05-05,1,Q193672
+502,"Robert Cecil, Viscount Cecil of Chelwood","Edgar Algernon Robert Gascoyne-Cecil, 1st Viscount Cecil of Chelwood",person,male,1864-09-14,London,United Kingdom,United Kingdom,1958-11-24,1,Q12702
+503,Nansen International Office for Refugees,,organization,,1921-00-00,Geneva,Switzerland,Switzerland,,1,Q743558
+505,Cordell Hull,Cordell Hull,person,male,1871-10-02,"Olympus, TN",USA,USA,1955-07-23,1,Q202979
+506,Emily Greene Balch,Emily Greene Balch,person,female,1867-01-08,"Jamaica Plain, MA",USA,USA,1961-01-09,1,Q215139
+507,John R. Mott,John Raleigh Mott,person,male,1865-05-25,"Livingston Manor, NY",USA,USA,1955-01-31,1,Q159726
+508,Friends Service Council,,organization,,1647-00-00,London,United Kingdom,United Kingdom,,1,Q677499
+509,American Friends Service Committee,,organization,,1917-00-00,"Washington, D.C.",USA,USA,,1,Q464677
+510,Lord Boyd Orr,"John Boyd Orr, Baron Boyd-Orr of Brechin Mearn",person,male,1880-09-23,Kilmaurs,Scotland,Scotland,1971-06-25,1,Q315143
+511,Ralph Bunche,Ralph Bunche,person,male,1904-08-07,"Detroit, MI",USA,USA,1971-12-09,1,Q213500
+512,Léon Jouhaux,Léon Jouhaux,person,male,1879-07-01,Paris,France,France,1954-04-28,1,Q155415
+513,Albert Schweitzer,Albert Schweitzer,person,male,1875-01-14,Kaysersberg,Germany,France,1965-09-04,1,Q49325
+514,George C. Marshall,George Catlett Marshall,person,male,1880-12-31,"Uniontown, PA",USA,USA,1959-10-16,1,Q151414
+515,Office of the United Nations High Commissioner for Refugees,,organization,,1950-12-14,Geneva,Switzerland,Switzerland,,2,Q132551
+516,Lester Bowles Pearson,Lester Bowles Pearson,person,male,1897-04-23,Toronto,Canada,Canada,1972-12-27,1,Q128604
+517,Georges Pire,Georges Pire,person,male,1910-02-10,Dinant,Belgium,Belgium,1969-01-30,1,Q158850
+518,Philip Noel-Baker,Philip J. Noel-Baker,person,male,1889-11-01,London,United Kingdom,United Kingdom,1982-10-08,1,Q211856
+519,Albert Lutuli,Albert John Lutuli,person,male,1898-00-00,Bulawayo,Southern Rhodesia,Zimbabwe,1967-07-21,1,Q212955
+520,Dag Hammarskjöld,Dag Hjalmar Agne Carl Hammarskjöld,person,male,1905-07-29,Jönköping,Sweden,Sweden,1961-09-18,1,Q1267
+523,League of Red Cross Societies,,organization,,1919-00-00,Paris,France,France,,1,Q1069175
+524,Martin Luther King Jr.,Martin Luther King Jr.,person,male,1929-01-15,"Atlanta, GA",USA,USA,1968-04-04,1,Q8027
+525,United Nations Children's Fund,,organization,,1946-00-00,"New York, NY",USA,USA,,1,Q740308
+526,René Cassin,René Cassin,person,male,1887-10-05,Bayonne,France,France,1976-02-20,1,Q232873
+527,International Labour Organization,,organization,,1919-00-00,Geneva,Switzerland,Switzerland,,1,Q54129
+528,Norman Borlaug,Norman Ernest Borlaug,person,male,1914-03-25,"Cresco, IA",USA,USA,2009-09-12,1,Q154824
+529,Willy Brandt,Willy Brandt,person,male,1913-12-18,Lübeck,Germany,Germany,1992-10-08,1,Q2514
+530,Henry Kissinger,Henry Alfred Kissinger,person,male,1923-05-27,Fürth,Germany,Germany,2023-11-29,1,Q66107
+531,Le Duc Tho,Le Duc Tho,person,male,1911-10-14,Nam Ha province,Vietnam,Vietnam,1990-10-13,1,Q233969
+532,Seán MacBride,Seán MacBride,person,male,1904-01-26,Paris,France,France,1988-01-15,1,Q244395
+533,Eisaku Satō,Eisaku Satō,person,male,1901-03-27,Tabuse,Japan,Japan,1975-06-03,1,Q179871
+534,Andrei Sakharov,Andrei Dmitrievich Sakharov,person,male,1921-05-21,Moscow,Russia,Russia,1989-12-14,1,Q997
+535,Betty Williams,Elizabeth Williams,person,female,1943-05-22,Belfast,Northern Ireland,Northern Ireland,2020-03-17,1,Q157690
+536,Mairead Corrigan,Mairead Corrigan,person,female,1944-01-27,Belfast,Northern Ireland,Northern Ireland,,1,Q157655
+537,Amnesty International,,organization,,1961-00-00,London,United Kingdom,United Kingdom,,1,Q42970
+538,Anwar al-Sadat,Mohamed Anwar al-Sadat,person,male,1918-12-25,Mit Abu al-Kawm,Egypt,Egypt,1981-10-06,1,Q42013
+539,Menachem Begin,Menachem Begin,person,male,1913-08-16,Brest Litovsk,Russian Empire,Belarus,1992-03-09,1,Q130873
+540,Mother Teresa,Mother Teresa,person,female,1910-08-26,Uskup,Ottoman Empire,North Macedonia,1997-09-05,1,Q30547
+541,Adolfo Pérez Esquivel,Adolfo Pérez Esquivel,person,male,1931-11-26,Buenos Aires,Argentina,Argentina,,1,Q206505
+543,Alva Myrdal,Alva Myrdal,person,female,1902-01-31,Uppsala,Sweden,Sweden,1986-02-01,1,Q152437
+544,Alfonso García Robles,Alfonso García Robles,person,male,1911-03-20,Zamora,Mexico,Mexico,1991-09-02,1,Q203843
+545,Lech Wałęsa,Lech Wałęsa,person,male,1943-09-29,Popowo,Poland,Poland,,1,Q444
+546,Desmond Tutu,Desmond Mpilo Tutu,person,male,1931-10-07,Klerksdorp,South Africa,South Africa,2021-12-26,1,Q43033
+547,International Physicians for the Prevention of Nuclear War,,organization,,1980-00-00,"Boston, MA",USA,USA,,1,Q245385
+548,Elie Wiesel,Elie Wiesel,person,male,1928-09-30,Sighet,Romania,Romania,2016-07-02,1,Q18391
+549,Oscar Arias Sánchez,Oscar Arias Sánchez,person,male,1940-09-13,Heredia,Costa Rica,Costa Rica,,1,Q49344
+550,United Nations Peacekeeping Forces,,organization,,1948-00-00,"New York, NY",USA,USA,,1,Q219575
+551,The 14th Dalai Lama,The 14th Dalai Lama (Tenzin Gyatso),person,male,1935-07-06,Taktser,Tibet,China,,1,Q17293
+552,Mikhail Gorbachev,Mikhail Sergeyevich Gorbachev,person,male,1931-03-02,Privolnoye,USSR,Russia,2022-08-30,1,Q30487
+553,Aung San Suu Kyi,Aung San Suu Kyi,person,female,1945-06-19,Rangoon,Burma,Myanmar,,1,Q36740
+554,Rigoberta Menchú Tum,Rigoberta Menchú Tum,person,female,1959-01-09,Aldea Chimel,Guatemala,Guatemala,,1,Q188620
+555,Nelson Mandela,Nelson Rolihlahla Mandela,person,male,1918-07-18,Mvezo,South Africa,South Africa,2013-12-05,1,Q8023
+556,F.W. de Klerk,Frederik Willem de Klerk,person,male,1936-03-18,Johannesburg,South Africa,South Africa,2021-11-11,1,Q151813
+557,Yasser Arafat,Yasser Arafat,person,male,1929-08-24,Cairo,Egypt,Egypt,2004-11-11,1,Q34211
+558,Shimon Peres,Shimon Peres,person,male,1923-08-16,Vishneva,Poland,Belarus,2016-09-28,1,Q57410
+559,Yitzhak Rabin,Yitzhak Rabin,person,male,1922-03-01,Jerusalem,British Mandate of Palestine,Israel,1995-11-04,1,Q34060
+560,Joseph Rotblat,Joseph Rotblat,person,male,1908-11-04,Warsaw,Russian Empire,Poland,2005-08-31,1,Q219982
+561,Pugwash Conferences on Science and World Affairs,,organization,,1957-00-00,Pugwash,Canada,Canada,,1,Q381282
+562,Carlos Filipe Ximenes Belo,Carlos Filipe Ximenes Belo,person,male,1948-02-03,Wailacama,East Timor,East Timor,,1,Q234001
+563,José Ramos-Horta,José Ramos-Horta,person,male,1949-12-26,Dili,East Timor,East Timor,,1,Q11665
+564,International Campaign to Ban Landmines,,organization,,1992-00-00,,USA,USA,,1,Q325523
+565,Jody Williams,Jody Williams,person,female,1950-10-09,"Rutland, VT",USA,USA,,1,Q211239
+566,John Hume,John Hume,person,male,1937-01-18,Londonderry,Northern Ireland,Northern Ireland,2020-08-03,1,Q193630
+567,David Trimble,David Trimble,person,male,1944-10-15,Belfast,Northern Ireland,Northern Ireland,2022-07-25,1,Q192556
+568,Doctors Without Borders,,organization,,1971-00-00,Paris,France,France,,1,Q49330
+569,Sully Prudhomme,Sully Prudhomme,person,male,1839-03-16,Paris,France,France,1907-09-07,1,Q42247
+571,Theodor Mommsen,Christian Matthias Theodor Mommsen,person,male,1817-11-30,Garding,Schleswig,Germany,1903-11-01,1,Q25351
+572,Bjørnstjerne Bjørnson,Bjørnstjerne Martinus Bjørnson,person,male,1832-12-08,Kvikne,Norway,Norway,1910-04-26,1,Q46405
+573,Frédéric Mistral,Frédéric Mistral,person,male,1830-09-08,Maillane,France,France,1914-03-25,1,Q42596
+574,José Echegaray,José Echegaray y Eizaguirre,person,male,1832-04-19,Madrid,Spain,Spain,1916-09-04,1,Q127349
+575,Henryk Sienkiewicz,Henryk Sienkiewicz,person,male,1846-05-05,Wola Okrzejska,Poland,Poland,1916-11-15,1,Q41502
+576,Giosuè Carducci,Giosuè Carducci,person,male,1835-07-27,Val di Castello,Tuscany,Italy,1907-02-16,1,Q43440
+577,Rudyard Kipling,Rudyard Kipling,person,male,1865-12-30,Bombay,British India,India,1936-01-18,1,Q34743
+578,Rudolf Eucken,Rudolf Christoph Eucken,person,male,1846-01-05,Aurich,East Friesland,Germany,1926-09-14,1,Q47695
+579,Selma Lagerlöf,Selma Ottilia Lovisa Lagerlöf,person,female,1858-11-20,Mårbacka,Sweden,Sweden,1940-03-16,1,Q44519
+580,Paul Heyse,Paul Johann Ludwig Heyse,person,male,1830-03-15,Berlin,Prussia,Germany,1914-04-02,1,Q76487
+581,Maurice Maeterlinck,Count Maurice (Mooris) Polidore Marie Bernhard Maeterlinck,person,male,1862-08-29,Ghent,Belgium,Belgium,1949-05-06,1,Q49747
+582,Gerhart Hauptmann,Gerhart Johann Robert Hauptmann,person,male,1862-11-15,Bad Salzbrunn,Prussia,Poland,1946-06-06,1,Q43523
+583,Rabindranath Tagore,Rabindranath Tagore,person,male,1861-05-07,Calcutta,India,India,1941-08-07,1,Q7241
+584,Romain Rolland,Romain Rolland,person,male,1866-01-29,Clamecy,France,France,1944-12-30,1,Q47162
+585,Verner von Heidenstam,Carl Gustaf Verner von Heidenstam,person,male,1859-07-06,Olshammar,Sweden,Sweden,1940-05-20,1,Q129173
+586,Karl Gjellerup,Karl Adolph Gjellerup,person,male,1857-06-02,Roholte,Denmark,Denmark,1919-10-11,1,Q131487
+587,Henrik Pontoppidan,Henrik Pontoppidan,person,male,1857-07-24,Fredericia,Denmark,Denmark,1943-08-21,1,Q225554
+588,Carl Spitteler,Carl Friedrich Georg Spitteler,person,male,1845-04-24,Liestal,Switzerland,Switzerland,1924-12-29,1,Q226525
+589,Knut Hamsun,Knut Pedersen Hamsun,person,male,1859-08-04,Lom,Norway,Norway,1952-02-19,1,Q40826
+590,Anatole France,Anatole France,person,male,1844-04-16,Paris,France,France,1924-10-12,1,Q42443
+592,Jacinto Benavente,Jacinto Benavente,person,male,1866-08-12,Madrid,Spain,Spain,1954-07-14,1,Q83184
+593,William Butler Yeats,William Butler Yeats,person,male,1865-06-13,Dublin,Ireland,Ireland,1939-01-28,1,Q40213
+594,Władysław Reymont,Władysław Stanisław Reymont,person,male,1867-05-07,Kobiele Wielkie,Russian Empire,Poland,1925-12-05,1,Q121180
+596,George Bernard Shaw,George Bernard Shaw,person,male,1856-07-26,Dublin,Ireland,Ireland,1950-11-02,1,Q19185
+597,Grazia Deledda,Grazia Deledda,person,female,1871-09-27,"Nuoro, Sardinia",Italy,Italy,1936-08-15,1,Q7728
+600,Henri Bergson,Henri Bergson,person,male,1859-10-18,Paris,France,France,1941-01-04,1,Q42156
+601,Sigrid Undset,Sigrid Undset,person,female,1882-05-20,Kalundborg,Denmark,Denmark,1949-06-10,1,Q80889
+602,Thomas Mann,Thomas Mann,person,male,1875-06-06,Lübeck,Germany,Germany,1955-08-12,1,Q37030
+603,Sinclair Lewis,Sinclair Lewis,person,male,1885-02-07,"Sauk Centre, MN",USA,USA,1951-01-10,1,Q123469
+604,Erik Axel Karlfeldt,Erik Axel Karlfeldt,person,male,1864-07-20,Karlbo,Sweden,Sweden,1931-04-08,1,Q134641
+605,John Galsworthy,John Galsworthy,person,male,1867-08-14,Kingston Hill,United Kingdom,United Kingdom,1933-01-31,1,Q82248
+606,Ivan Bunin,Ivan Alekseyevich Bunin,person,male,1870-10-22,Voronezh,Russia,Russia,1953-11-08,1,Q46602
+607,Luigi Pirandello,Luigi Pirandello,person,male,1867-06-28,"Agrigento, Sicily",Italy,Italy,1936-12-10,1,Q1403
+608,Eugene O'Neill,Eugene Gladstone O'Neill,person,male,1888-10-16,"New York, NY",USA,USA,1953-11-27,1,Q93157
+609,Roger Martin du Gard,Roger Martin du Gard,person,male,1881-03-23,Neuilly-sur-Seine,France,France,1958-08-22,1,Q129155
+610,Pearl Buck,Pearl Buck,person,female,1892-06-26,"Hillsboro, WV",USA,USA,1973-03-06,1,Q80900
+613,Frans Eemil Sillanpää,Frans Eemil Sillanpää,person,male,1888-09-16,Hämeenkyrö,Russian Empire,Finland,1964-06-03,1,Q132723
+614,Johannes V. Jensen,Johannes Vilhelm Jensen,person,male,1873-01-20,Farsø,Denmark,Denmark,1950-11-25,1,Q159552
+615,Gabriela Mistral,Gabriela Mistral,person,female,1889-04-07,Vicuña,Chile,Chile,1957-01-10,1,Q80871
+617,Hermann Hesse,Hermann Hesse,person,male,1877-07-02,Calw,Germany,Germany,1962-08-09,1,Q25973
+618,André Gide,André Paul Guillaume Gide,person,male,1869-11-22,Paris,France,France,1951-02-19,1,Q47484
+619,T.S. Eliot,Thomas Stearns Eliot,person,male,1888-09-26,"St. Louis, MO",USA,USA,1965-01-04,1,Q37767
+620,William Faulkner,William Faulkner,person,male,1897-09-25,"New Albany, MS",USA,USA,1962-07-06,1,Q38392
+621,Bertrand Russell,Earl (Bertrand Arthur William) Russell,person,male,1872-05-18,Trelleck,United Kingdom,United Kingdom,1970-02-02,1,Q33760
+622,Pär Lagerkvist,Pär Fabian Lagerkvist,person,male,1891-05-23,Växjö,Sweden,Sweden,1974-07-11,1,Q93137
+623,François Mauriac,François Mauriac,person,male,1885-10-11,Bordeaux,France,France,1970-09-01,1,Q81685
+624,Winston Churchill,Sir Winston Leonard Spencer Churchill,person,male,1874-11-30,Woodstock,United Kingdom,United Kingdom,1965-01-24,1,Q8016
+625,Ernest Hemingway,Ernest Miller Hemingway,person,male,1899-07-21,"Oak Park, IL",USA,USA,1961-07-02,1,Q23434
+626,Halldór Laxness,Halldór Kiljan Laxness,person,male,1902-04-23,Reykjavik,Iceland,Iceland,1998-02-08,1,Q80321
+627,Juan Ramón Jiménez,Juan Ramón Jiménez,person,male,1881-12-24,Moguer,Spain,Spain,1958-05-29,1,Q131318
+628,Albert Camus,Albert Camus,person,male,1913-11-07,Mondovi,French Algeria,Algeria,1960-01-04,1,Q34670
+629,Boris Pasternak,Boris Leonidovich Pasternak,person,male,1890-02-10,Moscow,Russia,Russia,1960-05-30,1,Q41223
+630,Salvatore Quasimodo,Salvatore Quasimodo,person,male,1901-08-20,Modica,Italy,Italy,1968-06-14,1,Q83038
+631,Saint-John Perse,Saint-John Perse,person,male,1887-05-31,Pointe-à-Pitre,"Guadeloupe, France","Guadeloupe, France",1975-09-20,1,Q132684
+633,Ivo Andrić,Ivo Andrić,person,male,1892-10-10,Dolac,Bosnia,Bosnia and Herzegovina,1975-03-13,1,Q47561
+634,John Steinbeck,John Steinbeck,person,male,1902-02-27,"Salinas, CA",USA,USA,1968-12-20,1,Q39212
+635,Giorgos Seferis,Giorgos Seferis,person,male,1900-03-13,Smyrna,Ottoman Empire,Turkey,1971-09-20,1,Q165823
+637,Jean-Paul Sartre,Jean-Paul Sartre,person,male,1905-06-21,Paris,France,France,1980-04-15,1,Q9364
+638,Mikhail Sholokhov,Mikhail Aleksandrovich Sholokhov,person,male,1905-05-24,Veshenskaya,Russia,Russia,1984-02-21,1,Q42398
+639,Shmuel Agnon,Shmuel Yosef Agnon,person,male,1888-07-17,Buczacz,Austria-Hungary,Ukraine,1970-02-17,1,Q133042
+640,Nelly Sachs,Nelly Sachs,person,female,1891-12-10,Berlin,Germany,Germany,1970-05-12,1,Q57074
+641,Miguel Angel Asturias,Miguel Angel Asturias,person,male,1899-10-19,Guatemala City,Guatemala,Guatemala,1974-06-09,1,Q75603
+642,Yasunari Kawabata,Yasunari Kawabata,person,male,1899-06-11,Osaka,Japan,Japan,1972-04-16,1,Q43736
+643,Samuel Beckett,Samuel Beckett,person,male,1906-04-13,Dublin,Ireland,Ireland,1989-12-22,1,Q37327
+644,Aleksandr Solzhenitsyn,Aleksandr Isayevich Solzhenitsyn,person,male,1918-12-11,Kislovodsk,Russia,Russia,2008-08-03,1,Q34474
+645,Pablo Neruda,Pablo Neruda,person,male,1904-07-12,Parral,Chile,Chile,1973-09-23,1,Q34189
+647,Heinrich Böll,Heinrich Böll,person,male,1917-12-21,Cologne,Germany,Germany,1985-07-16,1,Q42747
+648,Patrick White,Patrick White,person,male,1912-05-28,London,United Kingdom,United Kingdom,1990-09-30,1,Q129187
+649,Eyvind Johnson,Eyvind Johnson,person,male,1900-07-29,Svartbjörnsbyn,Sweden,Sweden,1976-08-25,1,Q131326
+650,Harry Martinson,Harry Martinson,person,male,1904-05-06,Jämshög,Sweden,Sweden,1978-02-11,1,Q132695
+651,Eugenio Montale,Eugenio Montale,person,male,1896-10-12,Genoa,Italy,Italy,1981-09-12,1,Q83174
+652,Saul Bellow,Saul Bellow,person,male,1915-06-10,"Lachine, Quebec",Canada,Canada,2005-04-05,1,Q83059
+653,Vicente Aleixandre,Vicente Aleixandre,person,male,1898-04-26,Sevilla,Spain,Spain,1984-12-14,1,Q134644
+654,Isaac Bashevis Singer,Isaac Bashevis Singer,person,male,1904-07-14,Leoncin,Russian Empire,Poland,1991-07-24,1,Q75612
+655,Odysseus Elytis,Odysseus Elytis,person,male,1911-11-02,Iráklion,Crete,Greece,1996-03-18,1,Q160478
+657,Czesław Miłosz,Czesław Miłosz,person,male,1911-06-30,Śeteniai,Russian Empire,Lithuania,2004-08-14,1,Q45970
+658,Elias Canetti,Elias Canetti,person,male,1905-07-25,Ruse,Bulgaria,Bulgaria,1994-08-14,1,Q80064
+659,Gabriel García Márquez,Gabriel García Márquez,person,male,1927-03-06,Aracataca,Colombia,Colombia,2014-04-17,1,Q5878
+660,William Golding,William Golding,person,male,1911-09-19,Newquay,United Kingdom,United Kingdom,1993-06-19,1,Q44183
+661,Jaroslav Seifert,Jaroslav Seifert,person,male,1901-09-23,Prague,Austria-Hungary,Czech Republic,1986-01-10,1,Q102483
+662,Claude Simon,Claude Simon,person,male,1913-10-10,Tananarive,Madagascar,Madagascar,2005-07-06,1,Q131549
+663,Wole Soyinka,Wole Soyinka,person,male,1934-07-13,Abeokuta,Nigeria,Nigeria,,1,Q41488
+664,Joseph Brodsky,Joseph Brodsky,person,male,1940-05-24,Leningrad,USSR,Russia,1996-01-28,1,Q862
+665,Naguib Mahfouz,Naguib Mahfouz,person,male,1911-12-11,Cairo,Egypt,Egypt,2006-08-30,1,Q7176
+666,Camilo José Cela,Camilo José Cela,person,male,1916-05-11,Iria Flavia,Spain,Spain,2002-01-17,1,Q132589
+667,Octavio Paz,Octavio Paz,person,male,1914-03-31,Mexico City,Mexico,Mexico,1998-04-19,1,Q46739
+668,Nadine Gordimer,Nadine Gordimer,person,female,1923-11-20,Springs,South Africa,South Africa,2014-07-13,1,Q47619
+669,Derek Walcott,Derek Walcott,person,male,1930-01-23,Castries,Saint Lucia,Saint Lucia,2017-03-17,1,Q132701
+670,Toni Morrison,Toni Morrison,person,female,1931-02-18,"Lorain, OH",USA,USA,2019-08-05,1,Q72334
+671,Kenzaburo Oe,Kenzaburo Oe,person,male,1935-01-31,Uchiko,Japan,Japan,2023-03-03,1,Q80095
+672,Seamus Heaney,Seamus Heaney,person,male,1939-04-13,Casteldàwson,Northern Ireland,Northern Ireland,2013-08-30,1,Q93356
+673,Wisława Szymborska,Wisława Szymborska,person,female,1923-07-02,Bnin,Poland,Poland,2012-02-01,1,Q42552
+674,Dario Fo,Dario Fo,person,male,1926-03-24,Leggiuno-Sangiano,Italy,Italy,2016-10-13,1,Q765
+675,José Saramago,José Saramago,person,male,1922-11-16,Azinhaga,Portugal,Portugal,2010-06-18,1,Q37060
+676,Günter Grass,Günter Grass,person,male,1927-10-16,Danzig,Free City of Danzig,Poland,2015-04-13,1,Q6538
+677,Ragnar Frisch,Ragnar Frisch,person,male,1895-03-03,Oslo,Norway,Norway,1973-01-31,1,Q187988
+678,Jan Tinbergen,Jan Tinbergen,person,male,1903-04-12,the Hague,the Netherlands,the Netherlands,1994-06-09,1,Q183181
+679,Paul A. Samuelson,Paul A. Samuelson,person,male,1915-05-15,"Gary, IN",USA,USA,2009-12-13,1,Q102454
+680,Simon Kuznets,Simon Kuznets,person,male,1901-04-30,Pinsk,Russian Empire,Belarus,1985-07-08,1,Q192577
+681,John R. Hicks,John R. Hicks,person,male,1904-04-08,Warwick,United Kingdom,United Kingdom,1989-05-20,1,Q184862
+682,Kenneth J. Arrow,Kenneth J. Arrow,person,male,1921-08-23,"New York, NY",USA,USA,2017-02-21,1,Q192592
+683,Wassily Leontief,Wassily Wassilyevich Leontief,person,male,1906-08-05,St. Petersburg,Russia,Russia,1999-02-05,1,Q44061
+684,Gunnar Myrdal,Gunnar Myrdal,person,male,1898-12-06,Skattungbyn,Sweden,Sweden,1987-05-17,1,Q152452
+685,Friedrich von Hayek,Friedrich August von Hayek,person,male,1899-05-08,Vienna,Austria,Austria,1992-03-23,1,Q1325
+686,Leonid Vitaliyevich Kantorovich,Leonid Vitaliyevich Kantorovich,person,male,1912-01-19,St. Petersburg,Russian Empire,Russia,1986-04-07,1,Q107441
+687,Tjalling C. Koopmans,Tjalling C. Koopmans,person,male,1910-08-28,'s Graveland,the Netherlands,the Netherlands,1985-02-26,1,Q110968
+688,Milton Friedman,Milton Friedman,person,male,1912-07-31,"Brooklyn, NY",USA,USA,2006-11-16,1,Q47426
+689,Bertil Ohlin,Bertil Ohlin,person,male,1899-04-23,Klippan,Sweden,Sweden,1979-08-03,1,Q179493
+690,James E. Meade,James E. Meade,person,male,1907-06-23,Swanage,United Kingdom,United Kingdom,1995-12-22,1,Q235843
+691,Herbert Simon,Herbert A. Simon,person,male,1916-06-15,"Milwaukee, WI",USA,USA,2001-02-09,1,Q181529
+692,Theodore W. Schultz,Theodore W. Schultz,person,male,1902-04-30,"Arlington, SD",USA,USA,1998-02-26,1,Q233947
+693,Sir Arthur Lewis,Sir Arthur Lewis,person,male,1915-01-23,Castries,British West Indies,Saint Lucia,1991-06-15,1,Q272519
+694,Lawrence R. Klein,Lawrence R. Klein,person,male,1920-09-14,"Omaha, NE",USA,USA,2013-10-20,1,Q295761
+695,James Tobin,James Tobin,person,male,1918-03-05,"Champaign, IL",USA,USA,2002-03-11,1,Q211776
+696,George J. Stigler,George J. Stigler,person,male,1911-01-17,"Renton, WA",USA,USA,1991-12-01,1,Q243534
+697,Gerard Debreu,Gerard Debreu,person,male,1921-07-04,Calais,France,France,2004-12-31,1,Q210960
+698,Richard Stone,Richard Stone,person,male,1913-08-30,London,United Kingdom,United Kingdom,1991-12-06,1,Q219733
+699,Franco Modigliani,Franco Modigliani,person,male,1918-06-18,Rome,Italy,Italy,2003-09-25,1,Q205850
+700,James M. Buchanan Jr.,James M. Buchanan Jr.,person,male,1919-10-03,"Murfreesboro, TN",USA,USA,2013-01-09,1,Q205353
+701,Robert M. Solow,Robert M. Solow,person,male,1924-08-23,"Brooklyn, NY",USA,USA,2023-12-21,1,Q157268
+702,Maurice Allais,Maurice Allais,person,male,1911-05-31,Paris,France,France,2010-10-09,1,Q105962
+703,Trygve Haavelmo,Trygve Haavelmo,person,male,1911-12-13,Skedsmo,Norway,Norway,1999-07-26,1,Q208124
+704,Harry M. Markowitz,Harry M. Markowitz,person,male,1927-08-24,"Chicago, IL",USA,USA,2023-06-22,1,Q272508
+705,Merton H. Miller,Merton H. Miller,person,male,1923-05-16,"Boston, MA",USA,USA,2000-06-03,1,Q157255
+706,William F. Sharpe,William F. Sharpe,person,male,1934-06-16,"Boston, MA",USA,USA,,1,Q274111
+707,Ronald H. Coase,Ronald H. Coase,person,male,1910-12-29,Willesden,United Kingdom,United Kingdom,2013-09-02,1,Q188113
+708,Gary Becker,Gary S. Becker,person,male,1930-12-02,"Pottsville, PA",USA,USA,2014-05-03,1,Q191020
+709,Robert W. Fogel,Robert W. Fogel,person,male,1927-07-01,"New York, NY",USA,USA,2013-06-11,1,Q237821
+710,Douglass C. North,Douglass C. North,person,male,1920-11-05,"Cambridge, MA",USA,USA,2015-11-23,1,Q243193
+711,John C. Harsanyi,John C. Harsanyi,person,male,1920-05-29,Budapest,Hungary,Hungary,2000-08-09,1,Q272510
+712,John F. Nash Jr.,John F. Nash Jr.,person,male,1928-06-13,"Bluefield, WV",USA,USA,2015-05-23,1,Q128736
+713,Reinhard Selten,Reinhard Selten,person,male,1930-10-05,Breslau,Germany,Poland,2016-08-23,1,Q12830
+714,Robert E. Lucas Jr.,Robert E. Lucas Jr.,person,male,1937-09-15,"Yakima, WA",USA,USA,2023-05-15,1,Q107264
+715,James A. Mirrlees,James A. Mirrlees,person,male,1936-07-05,Minnigaff,Scotland,Scotland,2018-08-29,1,Q176643
+716,William Vickrey,William Vickrey,person,male,1914-06-21,"Victoria, BC",Canada,Canada,1996-10-11,1,Q295673
+717,Robert C. Merton,Robert C. Merton,person,male,1944-07-31,"New York, NY",USA,USA,,1,Q287542
+718,Myron Scholes,Myron S. Scholes,person,male,1941-07-01,"Timmins, ON",Canada,Canada,,1,Q295647
+719,Amartya Sen,Amartya Sen,person,male,1933-11-03,Santiniketan,India,India,,1,Q132489
+720,Robert Mundell,Robert A. Mundell,person,male,1932-10-24,"Kingston, ON",Canada,Canada,2021-04-04,1,Q219721
+721,Il´ja M. Frank,Il´ja Mikhailovich Frank,person,male,1908-10-23,Leningrad,Russia,Russia,1990-06-22,1,Q192703
+722,Arvid Carlsson,Arvid Carlsson,person,male,1923-01-25,Uppsala,Sweden,Sweden,2018-06-29,1,Q298045
+723,Paul Greengard,Paul Greengard,person,male,1925-12-11,"New York, NY",USA,USA,2019-04-13,1,Q309979
+724,Eric Kandel,Eric R. Kandel,person,male,1929-11-07,Vienna,Austria,Austria,,1,Q155529
+725,Kim Dae-jung,Kim Dae-jung,person,male,1924-01-08,Mokpo,Korea,South Korea,2009-08-18,1,Q45785
+726,Zhores Alferov,Zhores I. Alferov,person,male,1930-03-15,"Vitebsk, Belorussia",USSR,Belarus,2019-03-01,1,Q183279
+727,Herbert Kroemer,Herbert Kroemer,person,male,1928-08-25,Weimar,Germany,Germany,2024-03-08,1,Q71016
+728,Jack Kilby,Jack S. Kilby,person,male,1923-11-08,"Jefferson City, MO",USA,USA,2005-06-20,1,Q182031
+729,Alan Heeger,Alan J. Heeger,person,male,1936-01-22,"Sioux City, IA",USA,USA,,1,Q106751
+730,Alan MacDiarmid,Alan G. MacDiarmid,person,male,1927-04-14,Masterton,New Zealand,New Zealand,2007-02-07,1,Q110942
+731,Hideki Shirakawa,Hideki Shirakawa,person,male,1936-08-20,Tokyo,Japan,Japan,2026-08-24,1,Q110916
+732,James J. Heckman,James J. Heckman,person,male,1944-04-19,"Chicago, IL",USA,USA,,1,Q312561
+733,Daniel L. McFadden,Daniel L. McFadden,person,male,1937-07-29,"Raleigh, NC",USA,USA,,1,Q312560
+734,Gao Xingjian,Gao Xingjian,person,male,1940-01-04,Ganzhou,China,China,,1,Q18143
+735,Leland Hartwell,Leland H. Hartwell,person,male,1939-10-30,"Los Angeles, CA",USA,USA,,1,Q295869
+736,Tim Hunt,Tim Hunt,person,male,1943-02-19,Neston,United Kingdom,United Kingdom,,1,Q309977
+737,Sir Paul Nurse,Sir Paul M. Nurse,person,male,1949-01-25,Norwich,United Kingdom,United Kingdom,,1,Q219716
+738,Eric Cornell,Eric A. Cornell,person,male,1961-12-19,"Palo Alto, CA",USA,USA,,1,Q205954
+739,Wolfgang Ketterle,Wolfgang Ketterle,person,male,1957-10-21,Heidelberg,West Germany,Germany,,1,Q76462
+740,Carl Wieman,Carl E. Wieman,person,male,1951-03-26,"Corvallis, OR",USA,USA,,1,Q206379
+741,William Knowles,William S. Knowles,person,male,1917-06-01,"Taunton, MA",USA,USA,2012-06-13,1,Q110947
+742,Ryoji Noyori,Ryoji Noyori,person,male,1938-09-03,Kobe,Japan,Japan,,1,Q157210
+743,K. Barry Sharpless,K. Barry Sharpless,person,male,1941-04-28,"Philadelphia, PA",USA,USA,,2,Q110925
+744,George A. Akerlof,George A. Akerlof,person,male,1940-06-17,"New Haven, CT",USA,USA,,1,Q222541
+745,A. Michael Spence,A. Michael Spence,person,male,1943-11-07,"Montclair, NJ",USA,USA,,1,Q157245
+746,Joseph E. Stiglitz,Joseph E. Stiglitz,person,male,1943-02-09,"Gary, IN",USA,USA,,1,Q18430
+747,V. S. Naipaul,Sir Vidiadhar Surajprasad Naipaul,person,male,1932-08-17,Chaguanas,Trinidad and Tobago,Trinidad and Tobago,2018-08-11,1,Q44593
+748,United Nations,,organization,,1945-00-00,"New York, NY",USA,USA,,1,Q1065
+749,Kofi Annan,Kofi Atta Annan,person,male,1938-04-08,Kumasi,Gold Coast,Ghana,2018-08-18,1,Q1254
+750,Sydney Brenner,Sydney Brenner,person,male,1927-01-13,Germiston,South Africa,South Africa,2019-04-05,1,Q234463
+751,H. Robert Horvitz,H. Robert Horvitz,person,male,1947-05-08,"Chicago, IL",USA,USA,,1,Q295659
+752,John E. Sulston,John E. Sulston,person,male,1942-03-27,Fulmer,United Kingdom,United Kingdom,2018-03-06,1,Q271532
+753,Raymond Davis Jr.,Raymond Davis Jr.,person,male,1914-10-14,"Washington, D.C.",USA,USA,2006-05-31,1,Q175519
+754,Masatoshi Koshiba,Masatoshi Koshiba,person,male,1926-09-19,Toyohashi,Japan,Japan,2020-11-12,1,Q155773
+755,Riccardo Giacconi,Riccardo Giacconi,person,male,1931-10-06,Genoa,Italy,Italy,2018-12-16,1,Q186481
+756,John B. Fenn,John B. Fenn,person,male,1917-06-15,"New York, NY",USA,USA,2010-12-10,1,Q106738
+757,Koichi Tanaka,Koichi Tanaka,person,male,1959-08-03,Toyama City,Japan,Japan,,1,Q110963
+758,Kurt Wüthrich,Kurt Wüthrich,person,male,1938-10-04,Aarberg,Switzerland,Switzerland,,1,Q110957
+759,Daniel Kahneman,Daniel Kahneman,person,male,1934-03-05,Tel Aviv,British Mandate of Palestine,Israel,2024-03-27,1,Q233950
+760,Vernon L. Smith,Vernon L. Smith,person,male,1927-01-01,"Wichita, KS",USA,USA,,1,Q295717
+761,Imre Kertész,Imre Kertész,person,male,1929-11-09,Budapest,Hungary,Hungary,2016-03-31,1,Q47755
+762,Jimmy Carter,James Earl Carter,person,male,1924-10-01,"Plains, GA",USA,USA,2024-12-29,1,Q23685
+763,J. M. Coetzee,John M. Coetzee,person,male,1940-02-09,Cape Town,South Africa,South Africa,,1,Q43293
+764,Paul C. Lauterbur,Paul C. Lauterbur,person,male,1929-05-06,"Sidney, OH",USA,USA,2007-03-27,1,Q106547
+765,Sir Peter Mansfield,Sir Peter Mansfield,person,male,1933-10-09,London,United Kingdom,United Kingdom,2017-02-08,1,Q243601
+766,Alexei Abrikosov,Alexei Alexeyevich Abrikosov,person,male,1928-06-25,Moscow,USSR,Russia,2017-03-29,1,Q188128
+767,Vitaly L. Ginzburg,Vitaly Lazarevich Ginzburg,person,male,1916-10-04,Moscow,Russia,Russia,2009-11-08,1,Q104668
+768,Anthony J. Leggett,Anthony J. Leggett,person,male,1938-03-26,London,United Kingdom,United Kingdom,2026-03-08,1,Q192718
+769,Peter Agre,Peter Agre,person,male,1949-01-30,"Northfield, MN",USA,USA,,1,Q102250
+770,Roderick MacKinnon,Roderick MacKinnon,person,male,1956-02-19,"Burlington, MA",USA,USA,,1,Q211482
+771,Robert F. Engle III,Robert F. Engle III,person,male,1942-11-10,"Syracuse, NY",USA,USA,,1,Q295653
+772,Clive W.J. Granger,Clive W.J. Granger,person,male,1934-09-04,Swansea,United Kingdom,United Kingdom,2009-05-27,1,Q312575
+773,Shirin Ebadi,Shirin Ebadi,person,female,1947-06-21,Hamadan,Iran,Iran,,1,Q131152
+774,Richard Axel,Richard Axel,person,male,1946-07-02,"New York, NY",USA,USA,,1,Q211940
+775,Linda B. Buck,Linda B. Buck,person,female,1947-01-29,"Seattle, WA",USA,USA,,1,Q200136
+776,David J. Gross,David J. Gross,person,male,1941-02-19,"Washington, D.C.",USA,USA,,1,Q40262
+777,H. David Politzer,H. David Politzer,person,male,1949-08-31,"New York, NY",USA,USA,,1,Q107407
+778,Frank Wilczek,Frank Wilczek,person,male,1951-05-15,"New York, NY",USA,USA,,1,Q107450
+779,Aaron Ciechanover,Aaron Ciechanover,person,male,1947-10-01,Haifa,British Protectorate of Palestine,Israel,,1,Q233205
+780,Avram Hershko,Avram Hershko,person,male,1937-12-31,Karcag,Hungary,Hungary,,1,Q232302
+781,Irwin Rose,Irwin Rose,person,male,1926-07-16,"Brooklyn, NY",USA,USA,2015-06-03,1,Q230652
+782,Elfriede Jelinek,Elfriede Jelinek,person,female,1946-10-20,Mürzzuschlag,Austria,Austria,,1,Q47243
+783,Wangari Maathai,Wangari Muta Maathai,person,female,1940-04-01,Nyeri,Kenya,Kenya,2011-09-25,1,Q46795
+786,Finn E. Kydland,Finn E. Kydland,person,male,1943-12-01,Gjesdal,Norway,Norway,,1,Q211097
+787,Edward C. Prescott,Edward C. Prescott,person,male,1940-12-26,"Glens Falls, NY",USA,USA,2022-11-06,1,Q312585
+789,Barry J. Marshall,Barry J. Marshall,person,male,1951-09-30,Kalgoorlie,Australia,Australia,,1,Q202136
+790,J. Robin Warren,J. Robin Warren,person,male,1937-06-11,Adelaide,Australia,Australia,2024-07-23,1,Q208670
+791,Roy J. Glauber,Roy J. Glauber,person,male,1925-09-01,"New York, NY",USA,USA,2018-12-26,1,Q64188
+792,John L. Hall,John L. Hall,person,male,1934-08-21,"Denver, CO",USA,USA,,1,Q206390
+793,Theodor W. Hänsch,Theodor W. Hänsch,person,male,1941-10-30,Heidelberg,Germany,Germany,,1,Q71013
+794,Yves Chauvin,Yves Chauvin,person,male,1930-10-10,Menin,Belgium,Belgium,2015-01-27,1,Q202146
+795,Robert H. Grubbs,Robert H. Grubbs,person,male,1942-02-27,"Possum Trot, KY",USA,USA,2021-12-19,1,Q202140
+796,Richard R. Schrock,Richard R. Schrock,person,male,1945-01-04,"Berne, IN",USA,USA,,1,Q202159
+797,International Atomic Energy Agency,,organization,,1957-00-00,Vienna,Austria,Austria,,1,Q41984
+798,Mohamed ElBaradei,Mohamed ElBaradei,person,male,1942-06-17,Cairo,Egypt,Egypt,,1,Q133308
+799,Robert J. Aumann,Robert J. Aumann,person,male,1930-06-08,Frankfurt-on-the-Main,Germany,Germany,,1,Q157235
+800,Thomas C. Schelling,Thomas C. Schelling,person,male,1921-04-14,"Oakland, CA",USA,USA,2016-12-13,1,Q206460
+801,Harold Pinter,Harold Pinter,person,male,1930-10-10,London,United Kingdom,United Kingdom,2008-12-24,1,Q41042
+802,Andrew Z. Fire,Andrew Z. Fire,person,male,1959-04-27,"Stanford, CA",USA,USA,,1,Q202152
+803,Craig C. Mello,Craig C. Mello,person,male,1960-10-18,"New Haven, CT",USA,USA,,1,Q206455
+804,John C. Mather,John C. Mather,person,male,1946-08-07,"Roanoke, VA",USA,USA,,1,Q104651
+805,George F. Smoot,George F. Smoot,person,male,1945-02-20,"Yukon, FL",USA,USA,2025-09-18,1,Q179572
+806,Roger D. Kornberg,Roger D. Kornberg,person,male,1947-04-24,"St. Louis, MO",USA,USA,,1,Q170676
+807,Edmund S. Phelps,Edmund S. Phelps,person,male,1933-07-26,"Evanston, IL",USA,USA,2026-05-15,1,Q192566
+808,Orhan Pamuk,Orhan Pamuk,person,male,1952-06-07,Istanbul,Turkey,Turkey,,1,Q241248
+809,Muhammad Yunus,Muhammad Yunus,person,male,1940-06-28,Chittagong,British India,Bangladesh,,1,Q43969
+810,Grameen Bank,,organization,,1976-00-00,Dhaka,Bangladesh,Bangladesh,,1,Q188567
+811,Mario R. Capecchi,Mario R. Capecchi,person,male,1937-10-06,Verona,Italy,Italy,,1,Q215574
+812,Sir Martin J. Evans,Sir Martin J. Evans,person,male,1941-01-01,Stroud,United Kingdom,United Kingdom,,1,Q207719
+813,Oliver Smithies,Oliver Smithies,person,male,1925-06-23,Halifax,United Kingdom,United Kingdom,2017-01-10,1,Q216318
+814,Albert Fert,Albert Fert,person,male,1938-03-07,Carcassonne,France,France,,1,Q153219
+815,Peter Grünberg,Peter Grünberg,person,male,1939-05-18,Plzen,Czechoslovakia,Czech Republic,2018-04-09,1,Q57120
+816,Gerhard Ertl,Gerhard Ertl,person,male,1936-10-10,Bad Cannstatt,Germany,Germany,,1,Q60066
+817,Doris Lessing,Doris Lessing,person,female,1919-10-22,Kermanshah,Persia,Iran,2013-11-17,1,Q40874
+818,Intergovernmental Panel on Climate Change,,organization,,1988-00-00,"New York, NY",USA,USA,,1,Q171183
+819,Al Gore,Albert Arnold (Al) Gore  Jr.,person,male,1948-03-31,"Washington, D.C.",USA,USA,,1,Q19673
+820,Leonid Hurwicz,Leonid Hurwicz,person,male,1917-08-21,Moscow,Russia,Russia,2008-06-24,1,Q157262
+821,Eric S. Maskin,Eric S. Maskin,person,male,1950-12-12,"New York, NY",USA,USA,,1,Q233051
+822,Roger B. Myerson,Roger B. Myerson,person,male,1951-03-29,"Boston, MA",USA,USA,,1,Q232949
+823,Harald zur Hausen,Harald zur Hausen,person,male,1936-03-11,Gelsenkirchen,Germany,Germany,2023-05-28,1,Q75847
+824,Françoise Barré-Sinoussi,Françoise Barré-Sinoussi,person,female,1947-07-30,Paris,France,France,,1,Q103844
+825,Luc Montagnier,Luc Montagnier,person,male,1932-08-18,Chabris,France,France,2022-02-08,1,Q103598
+826,Yoichiro Nambu,Yoichiro Nambu,person,male,1921-01-18,Tokyo,Japan,Japan,2015-07-05,1,Q188120
+827,Makoto Kobayashi,Makoto Kobayashi,person,male,1944-04-07,Nagoya,Japan,Japan,,1,Q202164
+828,Toshihide Maskawa,Toshihide Maskawa,person,male,1940-02-07,Nagoya,Japan,Japan,2021-07-23,1,Q202168
+829,Osamu Shimomura,Osamu Shimomura,person,male,1928-08-27,Kyoto,Japan,Japan,2018-10-19,1,Q205345
+830,Martin Chalfie,Martin Chalfie,person,male,1947-01-15,"Chicago, IL",USA,USA,,1,Q106699
+831,Roger Y. Tsien,Roger Y. Tsien,person,male,1952-02-01,"New York, NY",USA,USA,2016-08-24,1,Q200470
+832,Jean-Marie Gustave Le Clézio,Jean-Marie Gustave Le Clézio,person,male,1940-04-13,Nice,France,France,,1,Q42037
+833,Martti Ahtisaari,Martti Ahtisaari,person,male,1937-06-23,Viipuri,Finland,Finland,2023-10-16,1,Q29230
+834,Paul Krugman,Paul Krugman,person,male,1953-02-28,"New York, NY",USA,USA,,1,Q131112
+835,Elizabeth H. Blackburn,Elizabeth H. Blackburn,person,female,1948-11-26,"Hobart, Tasmania",Australia,Australia,,1,Q26321
+836,Carol W. Greider,Carol W. Greider,person,female,1961-04-15,"San Diego, CA",USA,USA,,1,Q26322
+837,Jack W. Szostak,Jack W. Szostak,person,male,1952-11-09,London,United Kingdom,United Kingdom,,1,Q104600
+838,Charles K. Kao,Charles Kuen Kao,person,male,1933-11-04,Shanghai,China,China,2018-09-23,1,Q16389
+839,Willard S. Boyle,Willard S. Boyle,person,male,1924-08-19,"Amherst, NS",Canada,Canada,2011-05-07,1,Q73058
+840,George E. Smith,George E. Smith,person,male,1930-05-10,"White Plains, NY",USA,USA,2025-05-28,1,Q76373
+841,Venkatraman Ramakrishnan,Venkatraman Ramakrishnan,person,male,1952-00-00,"Chidambaram, Tamil Nadu",India,India,,1,Q60061
+842,Thomas A. Steitz,Thomas A. Steitz,person,male,1940-08-23,"Milwaukee, WI",USA,USA,2018-08-23,1,Q109559
+843,Ada E. Yonath,Ada E. Yonath,person,female,1939-06-22,Jerusalem,British Mandate of Palestine,Israel,2026-08-31,1,Q7426
+844,Herta Müller,Herta Müller,person,female,1953-08-17,"Nitzkydorf, Banat",Romania,Romania,,1,Q38049
+845,Barack H. Obama,Barack Hussein Obama,person,male,1961-08-04,"Honolulu, HI",USA,USA,,1,Q76
+846,Elinor Ostrom,Elinor Ostrom,person,female,1933-08-07,"Los Angeles, CA",USA,USA,2012-06-12,1,Q153761
+847,Oliver E. Williamson,Oliver E. Williamson,person,male,1932-09-27,"Superior, WI",USA,USA,,1,Q232062
+848,Robert G. Edwards,Robert G. Edwards,person,male,1925-09-27,Batley,United Kingdom,United Kingdom,2013-04-10,1,Q104913
+849,Andre Geim,Andre Geim,person,male,1958-10-21,Sochi,Russia,Russia,,1,Q104104
+850,Konstantin Novoselov,Konstantin Novoselov,person,male,1974-08-23,Nizhny Tagil,Russia,Russia,,1,Q106494
+851,Richard F. Heck,Richard F. Heck,person,male,1931-08-15,"Springfield, MA",USA,USA,2015-10-09,1,Q106471
+852,Ei-ichi Negishi,Ei-ichi Negishi,person,male,1935-07-14,Changchun,China,China,2021-06-06,1,Q105927
+853,Akira Suzuki,Akira Suzuki,person,male,1930-09-12,Mukawa,Japan,Japan,,1,Q105949
+854,Mario Vargas Llosa,Mario Vargas Llosa,person,male,1936-03-28,Arequipa,Peru,Peru,2025-04-13,1,Q39803
+855,Liu Xiaobo,Liu Xiaobo,person,male,1955-12-28,Changchun,China,China,2017-07-13,1,Q41617
+856,Peter A. Diamond,Peter A. Diamond,person,male,1940-04-29,"New York, NY",USA,USA,,1,Q109570
+857,Dale T. Mortensen,Dale T. Mortensen,person,male,1939-02-02,"Enterprise, OR",USA,USA,2014-01-09,1,Q109721
+858,Christopher A. Pissarides,Christopher A. Pissarides,person,male,1948-02-20,Nicosia,Cyprus,Cyprus,,1,Q109582
+861,Bruce A. Beutler,Bruce A. Beutler,person,male,1957-12-29,"Chicago, IL",USA,USA,,1,Q104592
+862,Jules A. Hoffmann,Jules A. Hoffmann,person,male,1941-08-02,Echternach,Luxembourg,Luxembourg,,1,Q105605
+863,Ralph M. Steinman,Ralph M. Steinman,person,male,1943-01-14,Montreal,Canada,Canada,2011-09-30,1,Q105494
+864,Saul Perlmutter,Saul Perlmutter,person,male,1959-00-00,"Champaign-Urbana, IL",USA,USA,,1,Q106949
+865,Brian P. Schmidt,Brian P. Schmidt,person,male,1967-02-24,"Missoula, MT",USA,USA,,1,Q201452
+866,Adam G. Riess,Adam G. Riess,person,male,1969-12-16,"Washington, D.C.",USA,USA,,1,Q106454
+867,Dan Shechtman,Dan Shechtman,person,male,1941-01-24,Tel Aviv,British Mandate of Palestine,Israel,,1,Q44111
+868,Tomas Tranströmer,Tomas Tranströmer,person,male,1931-04-15,Stockholm,Sweden,Sweden,2015-03-26,1,Q42122
+869,Ellen Johnson Sirleaf,Ellen Johnson Sirleaf,person,female,1938-10-29,Monrovia,Liberia,Liberia,,1,Q43179
+870,Leymah Gbowee,Leymah Gbowee,person,female,1972-02-01,Monrovia,Liberia,Liberia,,1,Q107037
+871,Tawakkol Karman,Tawakkol Karman,person,female,1979-02-07,Ta'izz,Yemen,Yemen,,1,Q104622
+872,Thomas J. Sargent,Thomas J. Sargent,person,male,1943-07-19,"Pasadena, CA",USA,USA,,1,Q107964
+873,Christopher A. Sims,Christopher A. Sims,person,male,1942-10-21,"Washington, D.C.",USA,USA,2026-03-14,1,Q109737
+874,Sir John B. Gurdon,Sir John B. Gurdon,person,male,1933-10-02,Dippenhall,United Kingdom,United Kingdom,2025-10-07,1,Q81218
+875,Shinya Yamanaka,Shinya Yamanaka,person,male,1962-09-04,Osaka,Japan,Japan,,1,Q80917
+876,Serge Haroche,Serge Haroche,person,male,1944-09-11,Casablanca,Morocco,Morocco,,1,Q109588
+877,David J. Wineland,David J. Wineland,person,male,1944-02-24,"Milwaukee, WI",USA,USA,,1,Q61045
+878,Robert J. Lefkowitz,Robert J. Lefkowitz,person,male,1943-04-15,"New York, NY",USA,USA,,1,Q80910
+879,Brian Kobilka,Brian K. Kobilka,person,male,1955-05-30,"Little Falls, MN",USA,USA,,1,Q80907
+880,Mo Yan,Mo Yan,person,male,1956-03-25,Gaomi,China,China,,1,Q8998
+881,European Union,,organization,,1952-00-00,,,,,1,Q458
+882,Alvin E. Roth,Alvin E. Roth,person,male,1951-12-18,"New York, NY",USA,USA,,1,Q28542
+883,Lloyd S. Shapley,Lloyd S. Shapley,person,male,1923-06-02,"Cambridge, MA",USA,USA,2016-03-12,1,Q244739
+884,James E. Rothman,James E. Rothman,person,male,1950-11-03,"Haverhill, MA",USA,USA,,1,Q444270
+885,Randy W. Schekman,Randy W. Schekman,person,male,1948-12-30,"St. Paul, MN",USA,USA,,1,Q740638
+886,Thomas C. Südhof,Thomas C. Südhof,person,male,1955-12-22,Göttingen,Germany,Germany,,1,Q97270
+887,François Englert,François Englert,person,male,1932-11-06,Etterbeek,Belgium,Belgium,2026-06-18,1,Q151746
+888,Peter Higgs,Peter W. Higgs,person,male,1929-05-29,Newcastle upon Tyne,United Kingdom,United Kingdom,2024-04-08,1,Q192112
+889,Martin Karplus,Martin Karplus,person,male,1930-03-15,Vienna,Austria,Austria,2024-12-28,1,Q903471
+890,Michael Levitt,Michael Levitt,person,male,1947-05-09,Pretoria,South Africa,South Africa,,1,Q6832227
+891,Arieh Warshel,Arieh Warshel,person,male,1940-11-20,Kibbutz Sde-Nahum,British Mandate of Palestine,Israel,,1,Q4790366
+892,Alice Munro,Alice Munro,person,female,1931-07-10,Wingham,Canada,Canada,2024-05-13,1,Q234819
+893,Organisation for the Prohibition of Chemical Weapons,,organization,,1997-00-00,,,,,1,Q842490
+894,Eugene F. Fama,Eugene F. Fama,person,male,1939-02-14,"Boston, MA",USA,USA,,1,Q359317
+895,Lars Peter Hansen,Lars Peter Hansen,person,male,1952-10-26,"Urbana, IL",USA,USA,,1,Q1386049
+896,Robert J. Shiller,Robert J. Shiller,person,male,1946-03-29,"Detroit, MI",USA,USA,,1,Q338151
+903,John O'Keefe,John O'Keefe,person,male,1939-11-18,"New York, NY",USA,USA,,1,Q1701279
+904,May-Britt Moser,May-Britt Moser,person,female,1963-01-04,Fosnavåg,Norway,Norway,,1,Q6796222
+905,Edvard I. Moser,Edvard I. Moser,person,male,1962-04-27,Ålesund,Norway,Norway,,1,Q5341373
+906,Isamu Akasaki,Isamu Akasaki,person,male,1929-01-30,Chiran,Japan,Japan,2021-04-01,1,Q1673706
+907,Hiroshi Amano,Hiroshi Amano,person,male,1960-09-11,Hamamatsu,Japan,Japan,,1,Q11443689
+908,Shuji Nakamura,Shuji Nakamura,person,male,1954-05-22,Ikata,Japan,Japan,,1,Q730065
+909,Eric Betzig,Eric Betzig,person,male,1960-01-13,"Ann Arbor, MI",USA,USA,,1,Q1351105
+910,Stefan W. Hell,Stefan W. Hell,person,male,1962-12-23,Arad,Romania,Romania,,1,Q91410
+911,William E. Moerner,William E. Moerner,person,male,1953-06-24,"Pleasanton, CA",USA,USA,,1,Q1387059
+912,Patrick Modiano,Patrick Modiano,person,male,1945-07-30,Paris,France,France,,1,Q222944
+913,Kailash Satyarthi,Kailash Satyarthi,person,male,1954-01-11,Vidisha,India,India,,1,Q3442375
+914,Malala Yousafzai,Malala Yousafzai,person,female,1997-07-12,Mingora,Pakistan,Pakistan,,1,Q32732
+915,Jean Tirole,Jean Tirole,person,male,1953-08-09,Troyes,France,France,,1,Q173994
+916,William C. Campbell,William C. Campbell,person,male,1930-06-28,Ramelton,Ireland,Ireland,,1,Q21061212
+917,Satoshi Ōmura,Satoshi Ōmura,person,male,1935-07-12,Yamanashi Prefecture,Japan,Japan,,1,Q21061207
+918,Tu Youyou,Tu Youyou,person,female,1930-12-30,Zhejiang Ningbo,China,China,,1,Q462843
+919,Takaaki Kajita,Takaaki Kajita,person,male,1959-03-09,Higashimatsuyama,Japan,Japan,,1,Q11538917
+920,Arthur B. McDonald,Arthur B. McDonald,person,male,1943-08-29,"Sydney, Nova Scotia",Canada,Canada,,1,Q710597
+921,Tomas Lindahl,Tomas Lindahl,person,male,1938-01-28,Stockholm,Sweden,Sweden,,1,Q1886068
+922,Paul Modrich,Paul Modrich,person,male,1946-06-13,"Raton, NM",USA,USA,,1,Q7151888
+923,Aziz Sancar,Aziz Sancar,person,male,1946-09-08,Savur,Turkey,Turkey,,1,Q15118973
+924,Svetlana Alexievich,Svetlana Alexievich,person,female,1948-05-31,Ivano-Frankivsk,Ukraine,Ukraine,,1,Q274334
+925,National Dialogue Quartet,,organization,,,,,,,1,Q21078159
+926,Angus Deaton,Angus Deaton,person,male,1945-10-19,Edinburgh,Scotland,Scotland,,1,Q204078
+927,Yoshinori Ohsumi,Yoshinori Ohsumi,person,male,1945-02-09,Fukuoka,Japan,Japan,,1,Q8056214
+928,David J. Thouless,David J. Thouless,person,male,1934-09-21,Bearsden,United Kingdom,United Kingdom,2019-04-06,1,Q726394
+929,F. Duncan M. Haldane,F. Duncan M. Haldane,person,male,1951-09-14,London,United Kingdom,United Kingdom,,1,Q1002250
+930,J. Michael Kosterlitz,J. Michael Kosterlitz,person,male,1943-06-22,Aberdeen,United Kingdom,United Kingdom,,1,Q1700920
+931,Jean-Pierre Sauvage,Jean-Pierre Sauvage,person,male,1944-10-21,Paris,France,France,,1,Q3169751
+932,Sir J. Fraser Stoddart,Sir J. Fraser Stoddart,person,male,1942-05-24,Edinburgh,United Kingdom,United Kingdom,2024-12-30,1,Q376243
+933,Bernard L. Feringa,Bernard L. Feringa,person,male,1951-05-18,Barger-Compascuum,the Netherlands,the Netherlands,,1,Q3259614
+934,Juan Manuel Santos,Juan Manuel Santos,person,male,1951-08-10,Bogotá,Colombia,Colombia,,1,Q57311
+935,Oliver Hart,Oliver Hart,person,male,1948-10-09,London,United Kingdom,United Kingdom,,1,Q432890
+936,Bengt Holmström,Bengt Holmström,person,male,1949-04-18,Helsinki,Finland,Finland,,1,Q354897
+937,Bob Dylan,Bob Dylan,person,male,1941-05-24,"Duluth, MN",USA,USA,,1,Q392
+938,Jeffrey C. Hall,Jeffrey C. Hall,person,male,1945-05-03,"New York, NY",USA,USA,,1,Q1686435
+939,Michael Rosbash,Michael Rosbash,person,male,1944-03-07,"Kansas City, MO",USA,USA,,1,Q1297741
+940,Michael W. Young,Michael W. Young,person,male,1949-03-28,"Miami, FL",USA,USA,,1,Q1929672
+941,Rainer Weiss,Rainer Weiss,person,male,1932-09-29,Berlin,Germany,Germany,2025-08-25,1,Q2128461
+942,Barry C. Barish,Barry C. Barish,person,male,1936-01-27,"Omaha, NE",USA,USA,,1,Q15900993
+943,Kip S. Thorne,Kip S. Thorne,person,male,1940-06-01,"Logan, UT",USA,USA,,1,Q323320
+944,Jacques Dubochet,Jacques Dubochet,person,male,1942-06-08,Aigle,Switzerland,Switzerland,,1,Q41585344
+945,Joachim Frank,Joachim Frank,person,male,1940-09-12,Siegen,Germany,Germany,,1,Q28833112
+946,Richard Henderson,Richard Henderson,person,male,1945-07-19,Edinburgh,Scotland,Scotland,,1,Q1678456
+947,Kazuo Ishiguro,Kazuo Ishiguro,person,male,1954-11-08,Nagasaki,Japan,Japan,,1,Q272855
+948,International Campaign to Abolish Nuclear Weapons,,organization,,2007-00-00,,Australia,Australia,,1,Q547940
+949,Richard H. Thaler,Richard H. Thaler,person,male,1945-09-12,"East Orange, NJ",USA,USA,,1,Q371212
+958,James P. Allison,James P. Allison,person,male,1948-08-07,"Alice, TX",USA,USA,,1,Q6140731
+959,Tasuku Honjo,Tasuku Honjo,person,male,1942-01-27,Kyoto,Japan,Japan,,1,Q2395341
+960,Arthur Ashkin,Arthur Ashkin,person,male,1922-09-02,"New York, NY",USA,USA,2020-09-21,1,Q708472
+961,Gérard Mourou,Gérard Mourou,person,male,1944-06-22,Albertville,France,France,,1,Q556543
+962,Donna Strickland,Donna Strickland,person,female,1959-05-27,Guelph,Canada,Canada,,1,Q56855591
+963,Frances H. Arnold,Frances H. Arnold,person,female,1956-07-25,"Pittsburgh, PA",USA,USA,,1,Q4273363
+964,George P. Smith,George P. Smith,person,male,1941-03-10,"Norwalk, CT",USA,USA,,1,Q56868017
+965,Sir Gregory P. Winter,Sir Gregory P. Winter,person,male,1951-04-14,Leicester,United Kingdom,United Kingdom,,1,Q1545000
+966,Denis Mukwege,Denis Mukwege,person,male,1955-03-01,Bukavu,Belgian Congo,Democratic Republic of the Congo,,1,Q1187542
+967,Nadia Murad,Nadia Murad Basee Taha,person,female,1993-03-10,Kojo,Iraq,Iraq,,1,Q22007112
+968,William D. Nordhaus,William D. Nordhaus,person,male,1941-05-31,"Albuquerque, NM",USA,USA,2026-10-30,1,Q562481
+969,Paul M. Romer,Paul M. Romer,person,male,1955-00-00,"Denver, CO",USA,USA,,1,Q509262
+970,William G. Kaelin Jr,William G. Kaelin Jr,person,male,1957-11-23,"New York, NY",USA,USA,,1,Q1603351
+971,Sir Peter J. Ratcliffe,Sir Peter J. Ratcliffe,person,male,1954-05-14,Lancashire,United Kingdom,United Kingdom,,1,Q2075967
+972,Gregg L. Semenza,Gregg L. Semenza,person,male,1956-07-12,"New York, NY",USA,USA,,1,Q1545025
+973,James Peebles,James Peebles,person,male,1935-04-25,Winnipeg,Canada,Canada,,1,Q728331
+974,Michel Mayor,Michel Mayor,person,male,1942-01-12,Lausanne,Switzerland,Switzerland,,1,Q123975
+975,Didier Queloz,Didier Queloz,person,male,1966-02-23,Geneva,Switzerland,Switzerland,,1,Q124013
+976,John B. Goodenough,John B. Goodenough,person,male,1922-07-25,Jena,Germany,Germany,2023-06-25,1,Q906529
+977,M. Stanley Whittingham,M. Stanley Whittingham,person,male,1941-12-22,,United Kingdom,United Kingdom,,1,Q285062
+978,Akira Yoshino,Akira Yoshino,person,male,1948-01-30,Suita,Japan,Japan,,1,Q4701206
+979,Olga Tokarczuk,Olga Tokarczuk,person,female,1962-01-29,Sulechów,Poland,Poland,,1,Q254032
+980,Peter Handke,Peter Handke,person,male,1942-12-06,Griffen,Austria,Austria,,1,Q44107
+981,Abiy Ahmed Ali,Abiy Ahmed Ali,person,male,1976-08-15,Beshasha,Ethiopia,Ethiopia,,1,Q50365049
+982,Abhijit Banerjee,Abhijit Banerjee,person,male,1961-02-21,Mumbai,India,India,,1,Q320578
+983,Esther Duflo,Esther Duflo,person,female,1972-10-25,Paris,France,France,,1,Q434509
+984,Michael Kremer,Michael Kremer,person,male,1964-11-12,"New York, NY",USA,USA,,1,Q1635006
+985,Harvey J. Alter,Harvey J. Alter,person,male,1935-09-12,"New York, NY",USA,USA,,1,Q5677307
+986,Michael Houghton,Michael Houghton,person,male,1949-00-00,,United Kingdom,United Kingdom,,1,Q1927895
+987,Charles M. Rice,Charles M. Rice,person,male,1952-08-25,"Sacramento, CA",USA,USA,,1,Q22669757
+988,Roger Penrose,Roger Penrose,person,male,1931-08-08,Colchester,United Kingdom,United Kingdom,,1,Q193803
+989,Reinhard Genzel,Reinhard Genzel,person,male,1952-03-24,Bad Homburg vor der Höhe,Germany,Germany,,1,Q65807
+990,Andrea Ghez,Andrea Ghez,person,female,1965-06-16,"New York, NY",USA,USA,,1,Q493956
+991,Emmanuelle Charpentier,Emmanuelle Charpentier,person,female,1968-12-11,Juvisy-sur-Orge,France,France,,1,Q17280087
+992,Jennifer A. Doudna,Jennifer A. Doudna,person,female,1964-02-19,"Washington, D.C.",USA,USA,,1,Q56068
+993,Louise Glück,Louise Glück,person,female,1943-04-22,"New York, NY",USA,USA,2023-10-13,1,Q2344210
+994,World Food Programme,,organization,,1961-00-00,,,,,1,Q204344
+995,Paul R. Milgrom,Paul R. Milgrom,person,male,1948-04-20,"Detroit, MI",USA,USA,,1,Q1359990
+996,Robert B. Wilson,Robert B. Wilson,person,male,1937-05-16,"Geneva, NE",USA,USA,,1,Q377265
+997,David Julius,David Julius,person,male,1955-11-04,"New York, NY",USA,USA,,1,Q1174906
+998,Ardem Patapoutian,Ardem Patapoutian,person,male,1967-10-01,Beirut,Lebanon,Lebanon,,1,Q60322501
+999,Syukuro Manabe,Syukuro Manabe,person,male,1931-09-21,"Shingu, Ehime",Japan,Japan,,1,Q3675789
+1000,Klaus Hasselmann,Klaus Hasselmann,person,male,1931-10-25,Hamburg,Germany,Germany,,1,Q109370
+1001,Giorgio Parisi,Giorgio Parisi,person,male,1948-08-04,Rome,Italy,Italy,,1,Q1235614
+1002,Benjamin List,Benjamin List,person,male,1968-01-11,Frankfurt-on-the-Main,Germany,Germany,,1,Q105572
+1003,David W.C. MacMillan,David W.C. MacMillan,person,male,1968-03-16,Bellshill,United Kingdom,United Kingdom,,1,Q5237001
+1004,Abdulrazak Gurnah,Abdulrazak Gurnah,person,male,1948-00-00,,,,,1,Q317877
+1005,Maria Ressa,Maria Ressa,person,female,1963-10-02,Manila,Philippines,Philippines,,1,Q6761526
+1006,Dmitry Muratov,Dmitry Andreyevich Muratov,person,male,1961-10-29,Kubyshev,USSR,Russia,,1,Q1823418
+1007,David Card,David Card,person,male,1956-00-00,Guelph,Canada,Canada,,1,Q1173928
+1008,Joshua D. Angrist,Joshua D. Angrist,person,male,1960-09-18,"Columbus, OH",USA,USA,,1,Q921499
+1009,Guido W. Imbens,Guido W. Imbens,person,male,1963-09-03,Geldrop,the Netherlands,the Netherlands,,1,Q16730042
+1011,Svante Pääbo,Svante Pääbo,person,male,1955-04-20,Stockholm,Sweden,Sweden,,1,Q170342
+1012,Alain Aspect,Alain Aspect,person,male,1947-06-15,Agen,France,France,,1,Q364997
+1013,John Clauser,John F. Clauser,person,male,1942-12-01,"Pasadena, CA",USA,USA,,1,Q1365270
+1014,Anton Zeilinger,Anton Zeilinger,person,male,1945-05-20,Ried im Innkreis,Austria,Austria,,1,Q78610
+1015,Carolyn Bertozzi,Carolyn R. Bertozzi,person,female,1966-10-10,"Boston, MA",USA,USA,,1,Q7442
+1016,Morten Meldal,Morten Meldal,person,male,1954-01-16,Copenhagen,Denmark,Denmark,,1,Q6914509
+1017,Annie Ernaux,Annie Ernaux,person,female,1940-09-01,Lillebonne,France,France,,1,Q1153825
+1018,Ales Bialiatski,Ales Bialiatski,person,male,1962-09-25,"Vyartsilya, Karelia",Russia,Russia,,1,Q118263
+1019,Memorial,,organization,,1987-00-00,Moscow,Russia,Russia,,1,Q851563
+1020,Center for Civil Liberties,,organization,,2007-00-00,Kyiv,Ukraine,Ukraine,,1,Q114452906
+1021,Ben Bernanke,Ben S. Bernanke,person,male,1953-12-13,"Augusta, GA",USA,USA,,1,Q201795
+1022,Douglas Diamond,Douglas W. Diamond,person,male,1953-10-25,"Chicago, IL",USA,USA,,1,Q185871
+1023,Philip Dybvig,Philip H. Dybvig,person,male,1955-05-22,"Gainesville, FL",USA,USA,,1,Q24565948
+1024,Katalin Karikó,Katalin Karikó,person,female,1955-01-17,Szolnok,Hungary,Hungary,,1,Q88608397
+1025,Drew Weissman,Drew Weissman,person,male,1959-09-07,"Lexington, MA",USA,USA,,1,Q88608402
+1026,Pierre Agostini,Pierre Agostini,person,male,1941-07-23,Tunis,French protectorate of Tunisia,Tunisia,,1,Q122921025
+1027,Ferenc Krausz,Ferenc Krausz,person,male,1962-05-17,Mór,Hungary,Hungary,,1,Q86970
+1028,Anne L’Huillier,Anne L’Huillier,person,female,1958-08-16,Paris,France,France,,1,Q565544
+1029,Moungi Bawendi,Moungi G. Bawendi,person,male,1961-00-00,Paris,France,France,,1,Q15433043
+1030,Louis Brus,Louis E. Brus,person,male,1943-00-00,"Cleveland, OH",USA,USA,2026-01-11,1,Q194646
+1031,Aleksey Yekimov,Aleksey Yekimov,person,male,1945-00-00,Leningrad,USSR,Russia,,1,Q1547368
+1032,Jon Fosse,Jon Fosse,person,male,1959-09-29,Haugesund,Norway,Norway,,1,Q443868
+1033,Narges Mohammadi,Narges Mohammadi,person,female,1972-04-21,Zanjan,Iran,Iran,,1,Q4967771
+1034,Claudia Goldin,Claudia Goldin,person,female,1946-05-14,"New York, NY",USA,USA,,1,Q1097475
+1035,Victor Ambros,Victor Ambros,person,male,1953-12-01,"Hanover, NH",USA,USA,,1,Q983858
+1036,Gary Ruvkun,Gary Ruvkun,person,male,1952-00-00,"Berkeley, CA",USA,USA,,1,Q504021
+1037,John J. Hopfield,John J. Hopfield,person,male,1933-07-15,"Chicago, IL",USA,USA,,1,Q391237
+1038,Geoffrey Hinton,Geoffrey Hinton,person,male,1947-12-06,London,United Kingdom,United Kingdom,,1,Q92894
+1039,David Baker,David Baker,person,male,1962-00-00,"Seattle, WA",USA,USA,,1,Q3814528
+1040,Demis Hassabis,Demis Hassabis,person,male,1976-07-27,London,United Kingdom,United Kingdom,,1,Q3022141
+1041,John Jumper,John Jumper,person,male,1985-00-00,"Little Rock, AR",USA,USA,,1,Q89620738
+1042,Han Kang,Han Kang,person,female,1970-11-27,Gwangju,South Korea,South Korea,,1,Q5646626
+1043,Nihon Hidankyo,,organization,,1956-08-10,Nagasaki,Japan,Japan,,1,Q1989908
+1044,Daron Acemoglu,Daron Acemoglu,person,male,1967-09-03,Istanbul,Turkey,Turkey,,1,Q718581
+1045,Simon Johnson,Simon Henry Roberts Johnson,person,male,1963-00-00,Sheffield,United Kingdom,United Kingdom,,1,Q1461050
+1046,James A. Robinson,James A. Robinson,person,male,1960-00-00,,,,,1,Q19520018
+1047,Mary E. Brunkow,Mary E. Brunkow,person,female,1961-04-23,"Portland, OR",USA,USA,,1,Q136445350
+1048,Fred Ramsdell,Frederick J. Ramsdell,person,male,1960-12-04,"Elmhurst, IL",USA,USA,,1,Q28212107
+1049,Shimon Sakaguchi,Shimon Sakaguchi,person,male,1951-01-19,"Nagahama, Shiga",Japan,Japan,,1,Q17502433
+1050,John Clarke,John Clarke,person,male,1942-00-00,Cambridge,United Kingdom,United Kingdom,,1,Q555849
+1051,Michel H. Devoret,Michel H. Devoret,person,male,1953-00-00,Paris,France,France,,1,Q26703310
+1052,John M. Martinis,John M. Martinis,person,male,1958-00-00,,,,,1,Q28976188
+1053,Susumu Kitagawa,Susumu Kitagawa,person,male,1951-07-04,Kyoto,Japan,Japan,,1,Q11401680
+1054,Richard Robson,Richard Robson,person,male,1937-06-04,Glusburn,United Kingdom,United Kingdom,,1,Q23073819
+1055,Omar M. Yaghi,Omar M. Yaghi,person,male,1965-02-09,Amman,Jordan,Jordan,,1,Q743252
+1056,László Krasznahorkai,László Krasznahorkai,person,male,1954-01-05,Gyula,Hungary,Hungary,,1,Q512062
+1057,Maria Corina Machado,Maria Corina Machado,person,female,1967-00-00,,Venezuela,Venezuela,,1,Q439564
+1058,Joel Mokyr,Joel Mokyr,person,male,1946-07-26,Leiden,the Netherlands,the Netherlands,,1,Q2899100
+1059,Philippe Aghion,Philippe Aghion,person,male,1956-08-17,Paris,France,France,,1,Q376364
+1060,Peter Howitt,Peter Howitt,person,male,1946-05-31,,Canada,Canada,,1,Q7174757
+1061,Karl Deisseroth,Karl Deisseroth,person,male,1971-11-18,"Boston, MA",USA,USA,,1,Q935993
+1062,Peter Hegemann,Peter Hegemann,person,male,1954-12-11,Münster,Germany,Germany,,1,Q2075526
+1063,Georg Nagel,Georg Nagel,person,male,1953-08-24,Weingarten,Germany,Germany,,1,Q1247068
+1064,Francis Halzen,Francis Halzen,person,male,1944-03-23,Tienen,Belgium,Belgium,,1,Q20942818
+1065,Henri B. Kagan,Henri B. Kagan,person,male,1930-12-15,Boulogne-Billancourt,France,France,,1,Q354979
+1066,Kenso Soai,Kenso Soai,person,male,1950-00-00,Hiroshima,Japan,Japan,,1,Q24284511
+1067,Anne Carson,Anne Carson,person,female,1950-06-21,Toronto,Canada,Canada,,1,Q2633699
+1068,Navi Pillay,Navanethem Pillay,person,female,1941-09-23,Durban,South Africa,South Africa,,1,Q242078
+1069,Robert E. Hall,Robert E. Hall,person,male,1943-00-00,"Palo Alto, CA",USA,USA,,1,Q2156948
+1070,Michael Woodford,Michael Woodford,person,male,1955-11-04,"Chicopee, MA",USA,USA,,1,Q381692

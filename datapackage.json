@@ -1,0 +1,362 @@
+{
+  "name": "nobel-prizes",
+  "title": "Nobel Prizes and Laureates since 1901",
+  "description": "Women have received 70 of the 1,005 Nobel Prize awards to people since 1901, 7%, but one in five in the 2020s. Every Nobel Prize and laureate from 1901 to 2026: year, category, laureates, shares, motivations, birth dates and places, ages and affiliations, from the Nobel Prize API. Updated monthly.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "Nobel Prize winners list",
+    "Nobel laureates dataset",
+    "Nobel Prize by year and category",
+    "women Nobel Prize winners",
+    "Nobel Prize physics chemistry medicine",
+    "Nobel Peace Prize laureates",
+    "Nobel Prize literature winners",
+    "Nobel economics laureates",
+    "age of Nobel laureates",
+    "Nobel Prize by country",
+    "Nobel Prize CSV",
+    "Nobel Prize 2026"
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Nobel Prize Outreach terms of use for api.nobelprize.org: \"The Services are free to use according to the Creative Commons Zero (CC0) license\"",
+      "path": "https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nobel Prize Outreach, Nobel Prize API v2.1: laureates",
+      "path": "https://api.nobelprize.org/2.1/laureates?limit=5000"
+    },
+    {
+      "title": "Nobel Prize Outreach, Nobel Prize API v2.1: Nobel Prizes",
+      "path": "https://api.nobelprize.org/2.1/nobelPrizes?limit=5000"
+    },
+    {
+      "title": "Terms of use for api.nobelprize.org",
+      "path": "https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 400,
+    "gate": {
+      "resources": {
+        "nobel-awards": {
+          "minRows": 1000,
+          "key": [
+            "year",
+            "category",
+            "laureate_id"
+          ],
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "path": "data/nobel-awards.csv",
+      "name": "nobel-awards",
+      "title": "Every Nobel Prize award to a laureate, 1901 to 2026",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Award year."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Prize category (Economic Sciences is the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel, from 1969).",
+            "constraints": {
+              "enum": [
+                "Chemistry",
+                "Economic Sciences",
+                "Literature",
+                "Peace",
+                "Physics",
+                "Physiology or Medicine"
+              ]
+            }
+          },
+          {
+            "name": "laureate_id",
+            "type": "integer",
+            "description": "Nobel Prize API laureate id (links to nobel-laureates)."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Laureate's known name, or the organisation's name."
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "person or organization.",
+            "constraints": {
+              "enum": [
+                "person",
+                "organization"
+              ]
+            }
+          },
+          {
+            "name": "gender",
+            "type": "string",
+            "description": "female or male for people, as the Nobel Prize API gives it; blank for organisations."
+          },
+          {
+            "name": "share",
+            "type": "string",
+            "description": "The laureate's share of the prize: 1, 1/2, 1/3 or 1/4."
+          },
+          {
+            "name": "motivation",
+            "type": "string",
+            "description": "The prize motivation (citation), in English."
+          },
+          {
+            "name": "prize_status",
+            "type": "string",
+            "description": "received, declined (Sartre 1964, Le Duc Tho 1973) or restricted (Pasternak 1958, forced to decline), as the Nobel Prize API marks it."
+          },
+          {
+            "name": "age_at_award",
+            "type": "integer",
+            "description": "Age in the award year (award year minus birth year); blank for organisations."
+          },
+          {
+            "name": "affiliation",
+            "type": "string",
+            "description": "First affiliation at the time of the award, where given (mostly the sciences and economics)."
+          },
+          {
+            "name": "affiliation_country_now",
+            "type": "string",
+            "description": "Country of that affiliation, in today's borders."
+          },
+          {
+            "name": "birth_country_now",
+            "type": "string",
+            "description": "Laureate's country of birth in today's borders (for organisations, where founded)."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "category",
+          "laureate_id"
+        ]
+      }
+    },
+    {
+      "path": "data/nobel-laureates.csv",
+      "name": "nobel-laureates",
+      "title": "Every Nobel laureate (person or organisation)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "laureate_id",
+            "type": "integer",
+            "description": "Nobel Prize API laureate id."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Known name, or the organisation's name."
+          },
+          {
+            "name": "full_name",
+            "type": "string",
+            "description": "Full name (people only)."
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "person or organization.",
+            "constraints": {
+              "enum": [
+                "person",
+                "organization"
+              ]
+            }
+          },
+          {
+            "name": "gender",
+            "type": "string",
+            "description": "female or male for people; blank for organisations."
+          },
+          {
+            "name": "birth_date",
+            "type": "string",
+            "description": "Birth date (YYYY-MM-DD; month and day 00 where unknown), or founding date for organisations."
+          },
+          {
+            "name": "birth_city",
+            "type": "string",
+            "description": "Place of birth (or founding) as it was named then."
+          },
+          {
+            "name": "birth_country",
+            "type": "string",
+            "description": "Country of birth as it was then."
+          },
+          {
+            "name": "birth_country_now",
+            "type": "string",
+            "description": "Country of birth in today's borders."
+          },
+          {
+            "name": "death_date",
+            "type": "string",
+            "description": "Date of death, where applicable."
+          },
+          {
+            "name": "prizes",
+            "type": "integer",
+            "description": "Number of Nobel Prizes (Marie Curie, Linus Pauling, John Bardeen, Frederick Sanger and Barry Sharpless have two; the Red Cross three; UNHCR two)."
+          },
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata identifier."
+          }
+        ],
+        "primaryKey": [
+          "laureate_id"
+        ]
+      }
+    },
+    {
+      "path": "data/nobel-prizes.csv",
+      "name": "prizes-by-year-and-category",
+      "title": "Every Nobel Prize (year and category), including years not awarded",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Award year."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Prize category (Economic Sciences is the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel, from 1969).",
+            "constraints": {
+              "enum": [
+                "Chemistry",
+                "Economic Sciences",
+                "Literature",
+                "Peace",
+                "Physics",
+                "Physiology or Medicine"
+              ]
+            }
+          },
+          {
+            "name": "awarded",
+            "type": "boolean",
+            "description": "False in years when the prize was not awarded."
+          },
+          {
+            "name": "laureates",
+            "type": "integer",
+            "description": "Number of laureates sharing the prize."
+          },
+          {
+            "name": "prize_amount_sek",
+            "type": "integer",
+            "description": "Prize money in Swedish kronor in that year."
+          },
+          {
+            "name": "prize_amount_sek_adjusted",
+            "type": "integer",
+            "description": "Prize money adjusted to today's kronor, as the Nobel Prize API gives it."
+          },
+          {
+            "name": "top_motivation",
+            "type": "string",
+            "description": "The Nobel Prize API's top motivation: a citation shared by the laureates, or the note for prizes not awarded."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "category"
+        ]
+      }
+    },
+    {
+      "path": "data/nobel-women-by-decade.csv",
+      "name": "nobel-women-by-decade",
+      "title": "Nobel Prizes awarded to people and to women, by decade",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "decade",
+            "type": "string",
+            "description": "Decade (1900s = 1901-1909; 2020s = 2020-2026 so far)."
+          },
+          {
+            "name": "awards_to_people",
+            "type": "integer",
+            "description": "Awards to people (not organisations) in the decade."
+          },
+          {
+            "name": "awards_to_women",
+            "type": "integer",
+            "description": "Of which to women."
+          },
+          {
+            "name": "women_pct",
+            "type": "number",
+            "description": "Women's share of awards to people, percent, 1 decimal."
+          }
+        ],
+        "primaryKey": [
+          "decade"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "women-share-by-decade",
+      "title": "Women have received 7% of Nobel Prize awards since 1901, but one in five in the 2020s",
+      "description": "Share of Nobel Prize awards to people that went to women, by decade, all six categories. None in the 1950s; 16 of 82 in 2020-2026.",
+      "resourceName": "nobel-women-by-decade",
+      "specType": "plot",
+      "spec": {
+        "height": 320,
+        "marginLeft": 50,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Awards to women (% of awards to people)"
+        },
+        "marks": [
+          {
+            "type": "barY",
+            "x": "decade",
+            "y": "women_pct",
+            "fill": "#111827"
+          }
+        ]
+      }
+    }
+  ]
+}
