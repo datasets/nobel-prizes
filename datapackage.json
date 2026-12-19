@@ -342,7 +342,8 @@
         "height": 320,
         "marginLeft": 50,
         "x": {
-          "label": null
+          "label": null,
+          "tickRotate": -90
         },
         "y": {
           "grid": true,
