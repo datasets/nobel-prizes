@@ -336,28 +336,61 @@
       "name": "women-share-by-decade",
       "title": "Women have received 7% of Nobel Prize awards since 1901, but one in five in the 2020s",
       "description": "Share of Nobel Prize awards to people that went to women, by decade, all six categories. None in the 1950s; 16 of 82 in 2020-2026.",
-      "resourceName": "nobel-women-by-decade",
-      "specType": "plot",
+      "specType": "vega-lite",
       "spec": {
+        "width": "container",
         "height": 320,
-        "marginLeft": 50,
-        "x": {
-          "label": null,
-          "tickRotate": -90
-        },
-        "y": {
-          "grid": true,
-          "label": "Awards to women (% of awards to people)"
-        },
-        "marks": [
+        "transform": [
           {
-            "type": "barY",
-            "x": "decade",
-            "y": "women_pct",
-            "fill": "#111827"
+            "calculate": "toNumber(datum.women_pct)",
+            "as": "pct"
           }
-        ]
-      }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "x": {
+            "field": "decade",
+            "type": "ordinal",
+            "sort": null,
+            "axis": {
+              "title": null,
+              "labelAngle": -90,
+              "labelFontSize": 11
+            }
+          },
+          "y": {
+            "field": "pct",
+            "type": "quantitative",
+            "axis": {
+              "title": "Awards to women (% of awards to people)"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "decade",
+              "title": "Decade"
+            },
+            {
+              "field": "awards_to_women",
+              "title": "Awards to women"
+            },
+            {
+              "field": "awards_to_people",
+              "title": "Awards to people"
+            },
+            {
+              "field": "pct",
+              "title": "% to women"
+            }
+          ]
+        }
+      },
+      "resources": [
+        "nobel-women-by-decade"
+      ]
     }
   ]
 }
